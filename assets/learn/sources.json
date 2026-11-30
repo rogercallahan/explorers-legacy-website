@@ -1,5 +1,51 @@
 [
   {
+    "id": "nasa-pte-announcement",
+    "author": "Lam, David",
+    "title": "NASA Launches Nuclear Power Systems Student Contest",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+    "date": "17 Nov. 2026",
+    "supports": "News announcement published 17 Nov. 2026. The 2026–2027 Power to Explore Student Challenge invites K–12 students in the United States to learn about space nuclear power systems and illustrate how those systems could power a lunar exploration vision, and to write a short essay about a “superpower” of their own. Submissions are due March 1, 2027. Entries include a 200-word essay and an original illustration. Judges review entries in K–4, 5–8, and 9–12. One grand prize winner from each grade category receives a trip for two to NASA’s Glenn Research Center in Cleveland. Every student who submits an entry receives a digital certificate and an invitation to a virtual event with NASA experts. Future Engineers administers the challenge.",
+    "anchor": "nasa-pte-hello"
+  },
+  {
+    "id": "nasa-pte-contest",
+    "title": "Power to Explore Student Challenge",
+    "site": "NASA",
+    "url": "https://www.nasa.gov/power-to-explore",
+    "date": "Accessed 30 Nov. 2026",
+    "supports": "Official contest page, accessed 30 Nov. 2026. The 2026–2027 challenge is open for submissions. Entries include a 200-word essay and an original illustration. The written submission must describe at least one personal superpower, must be original, may not use generative AI, and must not include names. Illustrations should show a nuclear-powered lunar base that supports human and robotic exploration using radioisotope and fission-based power. Judging is in K–4, 5–8, and 9–12. Prize levels match the announcement: a digital certificate and virtual-event invitation for every entrant; a grand prize trip for two to NASA Glenn for one winner in each grade category.",
+    "anchor": "nasa-pte-entry"
+  },
+  {
+    "id": "nasa-pte-enter",
+    "title": "Power to Explore Challenge",
+    "site": "Future Engineers",
+    "url": "https://www.futureengineers.org/powertoexplore",
+    "date": "Accessed 30 Nov. 2026",
+    "supports": "Official entry page, accessed 30 Nov. 2026. Entries are due March 1, 2027, at 8:59 p.m. PT / 11:59 p.m. ET. Individual K–12 students attending U.S. public, private, or home schools can enter, including U.S. territories. No team entries are allowed. The page states the entry parts, the no-generative-AI rule, the three grade groups, and the prize levels, including 15 semifinalists per grade group (45 total), 3 finalists per group (9 total), and 1 grand prize winner per group (3 total). Future Engineers administers the challenge.",
+    "anchor": "nasa-pte-deadline"
+  },
+  {
+    "id": "nasa-pte-rules",
+    "title": "Power to Explore Student Challenge Rules 2026-2027",
+    "site": "Future Engineers",
+    "url": "https://festorage.blob.core.windows.net/powertoexplore2027/files/26-27_ChallengeRules_%20Power%20to%20Explore_Challenge.pdf",
+    "date": "Accessed 30 Nov. 2026",
+    "supports": "Official rules, accessed 30 Nov. 2026. Eligibility covers legal U.S. residents in grades K–12 at public, private, or home schools in the United States, including U.S. territories, DoDEA, and BIE schools. Employees of Future Engineers and NASA, their immediate family members, and members of their household are not eligible. One entry per student; team entries are not allowed. Title maximum 75 characters; written submission maximum 200 words; original illustration of a nuclear-powered lunar base. No generative AI; adults may help younger students type the form. Deadline: March 1, 2027, 11:59 p.m. Eastern Time (8:59 p.m. Pacific Time). Parent consent must be received by the time requested. Anticipated later dates, which may change: semifinalists April 22, finalists May 11, winners May 13. Prize levels and the grand prize as a 4-day/3-night trip for the winner and one parent or legal guardian, with an approximate retail value of up to $3,900. Prize-pack contents are anticipated, not guaranteed.",
+    "anchor": "nasa-pte-who"
+  },
+  {
+    "id": "nasa-pte-faq",
+    "title": "Power to Explore Challenge 2026-27 FAQs",
+    "site": "Future Engineers",
+    "url": "https://festorage.blob.core.windows.net/powertoexplore2027/files/FAQ_Power_to_Explore_Challenge-2026-2027.pdf",
+    "date": "Accessed 30 Nov. 2026",
+    "supports": "Official FAQ, accessed 30 Nov. 2026. Homeschool and after-school program students may participate if they are K–12 students in the U.S. Timeline: contest launch November 17, 2026; entries due March 1, 2027; virtual event and semifinalists announced April 22, 2027; finalists announced May 11, 2027; winners announced May 13, 2027. Children of NASA employees are not eligible. Prize and entry-format summaries match the official rules and contest page.",
+    "anchor": "nasa-pte-who"
+  },
+  {
     "id": "nasa-europa-clipper-earth-flyby",
     "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon",
     "site": "NASA Science",
