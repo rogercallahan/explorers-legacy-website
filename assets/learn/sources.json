@@ -1,5 +1,51 @@
 [
   {
+    "id": "nasa-crs25-launch",
+    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "site": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "date": "29 Nov. 2026",
+    "supports": "News release published 29 Nov. 2026. The Northrop Grumman Commercial Resupply Services 25 mission, or CRS-25, launched Cygnus XL with approximately 11,000 pounds of cargo. Liftoff was at 10:47 a.m. EST on Sunday, Nov. 29, on a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida. The cargo includes dozens of experiments: research to improve drug delivery for illnesses such as cancer and osteoarthritis, to predict how cancer spreads, to find better treatments for muscle loss, to improve radiation sensing, and to grow food for future long missions to the Moon and Mars. These are among hundreds of studies on the station each year. Cygnus XL is scheduled to stay until May 2027, then leave with several thousand pounds of items the crew no longer needs and burn up during re-entry. Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell. Lovell flew Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon. This page was published on launch day and lists a planned capture time. The actual capture and installation times in the lesson come from the later NASA posts.",
+    "anchor": "cygnus-xl-hello"
+  },
+  {
+    "id": "nasa-cygnus-xl-solar-arrays",
+    "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+    "site": "NASA Space Station Blog",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+    "date": "29 Nov. 2026",
+    "supports": "NASA Space Station Blog, 29 Nov. 2026. Cygnus XL deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 from Cape Canaveral Space Force Station in Florida. The lesson describes those arrays as round and says they turn sunlight into electricity for the trip.",
+    "anchor": "cygnus-xl-launch"
+  },
+  {
+    "id": "nasa-cygnus-xl-captured",
+    "title": "Cygnus XL Cargo Craft Captured with Robotic Arm",
+    "site": "NASA Space Station Blog",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+    "date": "1 Dec. 2026",
+    "supports": "NASA Space Station Blog, 1 Dec. 2026. At 2:54 a.m. EST, NASA astronaut Jessica Watkins, with help from NASA astronaut Luke Delaney, captured Cygnus XL with the station’s Canadarm2 robotic arm. Flight controllers at NASA’s Johnson Space Center in Houston were to use the arm to install the spacecraft on the Earth-facing port of the Unity module. Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell. Lovell flew Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon. Cygnus XL is scheduled to stay until May 2027, then leave with several thousand pounds of items the crew no longer needs and burn up during re-entry.",
+    "anchor": "cygnus-xl-catch"
+  },
+  {
+    "id": "nasa-cygnus-xl-installed",
+    "title": "Cygnus XL Installed on Station for Cargo Operations",
+    "site": "NASA Space Station Blog",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+    "date": "1 Dec. 2026",
+    "supports": "NASA Space Station Blog, 1 Dec. 2026. Cygnus XL was installed on the Earth-facing port of the Unity module at 5:37 a.m. EST on Dec. 1. NASA astronauts Jessica Watkins and Luke Delaney had captured it with Canadarm2 at 2:54 a.m. EST. The astronauts check for leaks before opening the hatches.",
+    "anchor": "cygnus-xl-verified"
+  },
+  {
+    "id": "space-com-cygnus-xl-arrives",
+    "author": "Wall, Mike",
+    "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
+    "site": "Space.com",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+    "date": "1 Dec. 2026",
+    "supports": "Space.com report by Mike Wall, updated 1 Dec. 2026. Cygnus XL arrived at the International Space Station on Dec. 1 with 11,000 pounds (4,990 kilograms) of supplies and experiments. NASA astronauts Jessica Watkins and Luke Delaney captured it with Canadarm2. This is the 25th Cygnus mission to the station for NASA and the fourth flight of the larger XL version, which can carry about 30% more cargo than the earlier Cygnus. SpaceX’s Dragon and Russia’s Progress dock directly with the station. Cygnus and Japan’s HTV-X are caught and attached with the robotic arm. The spacecraft is scheduled to stay until May 2027 and then burn up in the atmosphere. An editor’s note says the story was updated at 3 a.m. EST with the capture, before the 5:37 a.m. installation.",
+    "anchor": "cygnus-xl-hello"
+  },
+  {
     "id": "nasa-pte-announcement",
     "author": "Lam, David",
     "title": "NASA Launches Nuclear Power Systems Student Contest",
