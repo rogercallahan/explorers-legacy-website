@@ -50,7 +50,7 @@ def header(title):
 <main id="main-content" tabindex="-1">'''
 
 def footer():
-    return '''</main><footer><a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'''
+    return '''</main><footer><a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p><p>© 2026 Explorers Legacy Studios LLC</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'''
 
 def expedition(item):
     e = {k: ESC(v) if isinstance(v, str) else v for k, v in item.items()}
