@@ -1,5 +1,32 @@
 [
   {
+    "id": "esa-gaia-dr4-release",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "site": "European Space Agency (ESA)",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "date": "2 Dec. 2026",
+    "supports": "Gaia DR4 released 2 Dec. 2026; first principal data release; 66 months of observations; more than 400 TB; about 1.5 trillion observations of 2.8 billion stars and other objects; positions, motions, brightnesses of nearly two billion Milky Way stars; launched December 2013; half the observations gathered over the mission; thousands of new possible exoplanets; greatest number of dormant black holes found; dormant black holes found by star wobble (astrometry); new closest black hole has a white dwarf companion, first unambiguous such pairing; deeper analyses will help estimate the total number; largest binary-star catalogue; more than 400 million variable stars; asteroids, comets, millions of galaxies and quasars; variable stars as standard candles for distance; most of the science still to come; data free via the Gaia archive.",
+    "anchor": "gaia-dr4-hello"
+  },
+  {
+    "id": "science-news-gaia-dormant-black-holes",
+    "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+    "site": "Science News (Meghan Bartels)",
+    "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+    "date": "2 Dec. 2026",
+    "supports": "26 dormant black holes found with Gaia data, reported 2 Dec. 2026 in Astronomy & Astrophysics (doi 10.1051/0004-6361/202662927); three announced in 2022 and 2024, the paper describes the final 23; a lone star moves in a straight line while a star with a companion traces loops; closest new black hole about 650 light-years away, about 10 solar masses, orbited by a white dwarf, first definitive example of such a pairing; Kareem El-Badry (Caltech) says more are probably hiding in the data.",
+    "anchor": "gaia-dr4-black-holes"
+  },
+  {
+    "id": "esa-gaia-dr4-documentation",
+    "title": "Gaia Data Release 4 Documentation release 1.0",
+    "site": "ESA and Gaia Data Processing and Analysis Consortium (DPAC)",
+    "url": "https://gea.esac.esa.int/archive/documentation/GDR4/",
+    "date": "30 Nov. 2026",
+    "supports": "Gaia DR4 is based on data collected from July 25, 2014, to January 20, 2020 (nominal mission plus first six months of the extended mission); about 2.8 billion sources; gaia_source holds about 2 billion high-quality sources.",
+    "anchor": "gaia-dr4-mission"
+  },
+  {
     "id": "nasa-crs25-launch",
     "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
     "site": "NASA",
