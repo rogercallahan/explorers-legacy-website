@@ -1,5 +1,78 @@
 [
   {
+    "id": "nasa-roman-first-images",
+    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "site": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "date": "7 Dec. 2026",
+    "supports": "News release dated 7 Dec. 2026 (RELEASE 26-101). Seven views unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. Isaacman quote used in the lesson is the first sentence of his statement. Launched Aug. 30. Largest image has more than 10 billion pixels. Goals: dark energy, dark matter, and other worlds. Carina: more than a billion pixels, about 19,000 square light-years. Large Magellanic Cloud about a tenth the size of our galaxy. Beta Carinae / Miaplacidus, 113 light-years; Coronagraph Instrument; lacks bright planets or a dusty disk; other images used the Wide Field Instrument. Fornax A / NGC 1316 about 65 million light-years. Abell 3128 about 800 million light-years. Milky Way core: 28 fields, 300 million stars, preview of a planet survey. Orion Nebula: 1,500 light-years, in the sword of Orion, nearest massive star-forming region. Full science operations expected by Friday, Jan. 1, 2027. Data public once processed. This page says the Large Magellanic Cloud bar stretches across the midsection; the lesson does not use that placement.",
+    "anchor": "roman-hello"
+  },
+  {
+    "id": "nasa-roman-launch",
+    "title": "NASA’s Dark Universe-Seeking Nancy Grace Roman Space Telescope Launches",
+    "site": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+    "date": "30 Aug. 2026",
+    "supports": "Launch release dated 30 Aug. 2026 (RELEASE 26-071). Liftoff at 7:26 a.m. EDT Sunday, Aug. 30, 2026, on a SpaceX Falcon Heavy from Launch Complex 39A at NASA’s Kennedy Space Center in Florida. The lesson states that moment as 7:26 a.m. Eastern time (6:26 a.m. Central time). Aug. 30, 2026, is daylight time. Mission goals include dark matter, dark energy, and worlds outside our solar system.",
+    "anchor": "roman-hello"
+  },
+  {
+    "id": "nasa-roman-carina",
+    "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "date": "7 Dec. 2026",
+    "supports": "Feature dated 7 Dec. 2026. Mini mosaic spans about 19,000 square light-years. Just 9 hours for three broad fields. Previous telescopes would have taken over a month; the lesson says more than a month. Gum 31 carved by high-energy radiation from young stars in NGC 3324. Billion-pixel image with over 2 million stars; the lesson says more than 2 million. Infrared vision and dust that hides stars. The pixels gloss is the lesson’s wording.",
+    "anchor": "roman-carina"
+  },
+  {
+    "id": "nasa-roman-lmc",
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "date": "7 Dec. 2026",
+    "supports": "Feature dated 7 Dec. 2026. More than 10 million stars. Bar of stars offset from the middle of the Large Magellanic Cloud. The lesson uses the star count and variable stars, and does not locate the bar, because the Dec. 7 news release says the bar stretches across the midsection. Hours, filters, terabytes, and the 10 to 15 million range are not on this page.",
+    "anchor": "roman-lmc"
+  },
+  {
+    "id": "nasa-roman-fornax",
+    "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "date": "7 Dec. 2026",
+    "supports": "Feature dated 7 Dec. 2026. Single snapshot of Fornax A obtained in only 9 hours. A similar picture used to mean more than 100 separate images. Caption: NGC 1317 just right of center; NGC 1316 / Fornax A in the middle. The lesson omits left/right because the Caltech caption says left of center. Distance and the month are not on this page. The lesson also leaves out a sentence about how far the galaxy merger has gone.",
+    "anchor": "roman-fornax"
+  },
+  {
+    "id": "nasa-roman-abell",
+    "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "date": "7 Dec. 2026",
+    "supports": "Feature dated 7 Dec. 2026. Opening: over 800 million light-years. Caption: about 800 million light-years and a few hundred members. The lesson uses about 800 million. Spectra come from a grism that splits light; the lesson does not use the word grism. This page does not say this is the only first image with spectra.",
+    "anchor": "roman-abell"
+  },
+  {
+    "id": "caltech-roman-first-images",
+    "author": "Clavin, Whitney",
+    "title": "Roman Space Telescope’s First Images Showcase “Delightful Bestiary of Galaxies” and More",
+    "site": "Caltech",
+    "url": "https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more",
+    "date": "7 Dec. 2026",
+    "supports": "Whitney Clavin, Caltech, 7 Dec. 2026. One snapshot covers about 100 times more sky than Hubble. Coronagraph test turns off more than 99.9999 percent of Beta Carinae’s light; the star has no known planets. Milky Way mosaic contains 12 billion pixels. Captions: Carina mini mosaic in nine hours, Gum 31, infrared through dust; Large Magellanic Cloud about 28 hours, all eight filters, 2.5 terabytes, 10 to 15 million stars; Fornax A with NGC 1317 in nine hours and one frame, versus more than a hundred images and more than a month; Abell 3128 is the only first image with spectra; Orion is eight fields in 10 hours, versus up to a few weeks. Caltech places NGC 1317 just left of center; the lesson does not. The 300-megapixel camera figure is not used in the lesson. The narrow-look sentence is the lesson’s picture.",
+    "anchor": "roman-wide"
+  },
+  {
+    "id": "nasa-nancy-grace-roman",
+    "title": "Who is Nancy Grace Roman?",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/who-is-nancy-grace-roman/",
+    "date": "Accessed 8 Dec. 2026",
+    "supports": "Roman mission biography, accessed 8 Dec. 2026. Page metadata lists 24 Oct. 2023. Calls her the mother of the Hubble Space Telescope. Joined in early 1959, six months after NASA formed. First female executive at NASA and first Chief of Astronomy. Edward J. Weiler called her the mother of Hubble; he followed her as Chief of Astronomy after she retired in 1979. The lesson does not say she was one of NASA’s first women executives.",
+    "anchor": "roman-nancy"
+  },
+  {
     "id": "esa-gaia-dr4-release",
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "site": "European Space Agency (ESA)",
