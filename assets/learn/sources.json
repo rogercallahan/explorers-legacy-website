@@ -73,6 +73,69 @@
     "anchor": "roman-nancy"
   },
   {
+    "id": "photo-roman-carina",
+    "title": "Roman image of the Carina Nebula Complex",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Carina image. Credit: NASA, STScI, Caltech/IPAC. Not AI-made. No NASA insignia.",
+    "anchor": "roman-carina-photo"
+  },
+  {
+    "id": "photo-roman-lmc",
+    "title": "Roman image of the Large Magellanic Cloud",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Large Magellanic Cloud image. Credit: NASA, STScI, Caltech/IPAC. Not AI-made. No NASA insignia.",
+    "anchor": "roman-lmc-photo"
+  },
+  {
+    "id": "photo-roman-beta",
+    "title": "Roman coronagraph test of Beta Carinae",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "date": "7 Dec. 2026",
+    "supports": "Still from NASA Coronagraph CLIP.mp4 because the page still returned 404 on 9 Dec. 2026. Credit: NASA, JPL, Caltech/IPAC, STScI. Not AI-made. The insignia thumbnail was not used.",
+    "anchor": "roman-beta-photo"
+  },
+  {
+    "id": "photo-roman-fornax",
+    "title": "Roman image of Fornax A and NGC 1317",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Fornax image. Credit: NASA, STScI, Caltech/IPAC. Not AI-made. No NASA insignia.",
+    "anchor": "roman-fornax-photo"
+  },
+  {
+    "id": "photo-roman-abell",
+    "title": "Roman image of galaxy cluster Abell 3128",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Abell 3128 image. Credit: NASA, Caltech/IPAC, STScI. Not AI-made. No NASA insignia.",
+    "anchor": "roman-abell-photo"
+  },
+  {
+    "id": "photo-roman-milky",
+    "title": "Roman image of the Milky Way center",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Milky Way center mosaic. Credit: NASA, STScI, Caltech/IPAC. Not AI-made. No NASA insignia.",
+    "anchor": "roman-milky-photo"
+  },
+  {
+    "id": "photo-roman-orion",
+    "title": "Roman image of the Orion Nebula",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "date": "7 Dec. 2026",
+    "supports": "Web-sized NASA Orion Nebula image. Caption says 11 hours and eight fields. Caltech caption said 10 hours. Credit: NASA, STScI, Caltech/IPAC. Not AI-made. No NASA insignia.",
+    "anchor": "roman-orion-photo"
+  },
+  {
     "id": "esa-gaia-dr4-release",
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "site": "European Space Agency (ESA)",
