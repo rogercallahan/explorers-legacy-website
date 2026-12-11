@@ -1,5 +1,24 @@
 [
   {
+    "id": "nasa-imap-new-structures",
+    "author": "Johnson-Groh, Mara",
+    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+    "date": "8 Dec. 2026",
+    "supports": "NASA Science article by Mara Johnson-Groh, NASA’s Goddard Space Flight Center, 8 Dec. 2026. First six months of IMAP data. Windsock-shaped heliosphere. Lesson wording for the shield: harmful particles and radiation from the rest of the galaxy. Westlake resolution sentence kept exact, with a comma before said. AGU 2026 Annual Meeting in San Francisco on Dec. 7 and 8. Launched in 2025. Lagrange point 1, a million miles from Earth toward the Sun; the lesson says about a million miles. Builds on IBEX, first mapped in 2009. ENAs travel in straight lines. Filament suggests a scalloped edge that changes as time passes. Scientists think it forms in the move from low to high activity in the 11-year cycle and will keep tracking it. Four tail lobes in IBEX 2013 data. New central tail structure, cause not yet clear. Ribbon narrower than previously thought. G-cloud and local interstellar cloud overlap. The lesson says during the next few thousand years. The page says the next few millennia. Princeton leads. Johns Hopkins Applied Physics Laboratory operates the spacecraft.",
+    "anchor": "imap-hello"
+  },
+  {
+    "id": "nasa-imap-mission",
+    "title": "Interstellar Mapping and Acceleration Probe (IMAP)",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/mission/imap/",
+    "date": "Accessed 11 Dec. 2026",
+    "supports": "IMAP mission page, accessed 11 Dec. 2026. Page metadata lists 15 June 2023. Launch table: Sept. 24, 2025, at 7:30 a.m. EDT, Falcon 9, Launch Complex 39A at NASA’s Kennedy Space Center. The lesson states 7:30 a.m. Eastern time (6:30 a.m. Central time). Sept. 24, 2025, is daylight time. Sun-Earth L1, around one million miles from Earth toward the Sun. The lesson says about a million miles.",
+    "anchor": "imap-how"
+  },
+  {
     "id": "nasa-roman-first-images",
     "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
     "site": "NASA",
