@@ -1,5 +1,24 @@
 [
   {
+    "id": "jmammal-sorex-miipuvuchi",
+    "author": "McCain, C. M., Pittman, C., Li, J., & St Laurent, R. A.",
+    "title": "Describing a newly discovered mammal (Eulipotyphla, Soricidae, Sorex) from Southwest Colorado",
+    "site": "Journal of Mammalogy",
+    "url": "https://doi.org/10.1093/jmammal/gyag112",
+    "date": "15 Dec. 2026",
+    "supports": "Peer-reviewed description of Sorex miipuvuchi, the Miipʉvʉchi shrew. The journal page lists publication on 15 Dec. 2026 (received 24 June 2026, accepted 5 Nov. 2026). Authors are Christy M. McCain, Cameron Pittman, Jingchun Li, and Ryan A. St Laurent. The etymology says the name is the Ute word for tiny, pronounced Me-poo-vooch, with the final i underlined because it is silent. Izabella Cloud of the Southern Ute Cultural Preservation Department and Dr. Stacey Oberly, the Ute Language Manager, chose the name. Holotype UCM 20892 was caught 24 June 2012 near Spruce Pond on Haycamp Mesa, San Juan National Forest, Montezuma County. Seven animals in 2012 came from insect traps; two in 2024 came from shrew traps; nine in all, at Spruce Pond and Grouse Point. Head-body length 69–87 mm; weight 1.1–3 g. Compared with S. cinereus, S. haydeni, S. lyelli, and S. preblei. Shorter unicuspid row and a smaller fourth unicuspid. Craniodental analysis identified the new shrew every time; external measurements identified it 78 percent of the time, with two animals grouped with S. preblei. S. preblei is known from sagebrush habitats about 1,200–2,300 m; the new shrews were in mixed coniferous forest about 2,300–2,600 m. Micro-CT skull scans and genome sequencing, including six of the new shrews, place them in their own group on the mitochondrial tree and on the combined mitochondrial and nuclear tree. A nuclear-only test included only one new shrew, so it could not test the group by itself. Closest relative differs by test: S. haydeni or S. lyelli. The paper says the shrew is hard to catch and likely lives in more of the nearby forest, and that fur notes are early because fur was damaged in the traps. The lesson turns 69–87 mm into about 2.7–3.4 inches. The lesson does not give road directions or map coordinates. The lesson leaves out the paper’s notes on habitat threats and conservation rankings.",
+    "anchor": "shrew-hello"
+  },
+  {
+    "id": "cu-boulder-miipuvuchi-shrew",
+    "title": "CU scientists discover first new land mammal from the US in eight decades",
+    "site": "CU Boulder Today",
+    "url": "https://www.colorado.edu/today/2026/12/14/cu-scientists-discover-first-new-land-mammal-us-eight-decades",
+    "date": "14 Dec. 2026",
+    "supports": "News report dated 14 Dec. 2026. Names Sorex miipuvuchi, or the Miipʉvʉchi shrew, pronounced Me-poo-vooch, after the Ute word for tiny. Says the finding was published on Dec. 14 in the Journal of Mammalogy, and links the paper. Christy McCain led the team; she is a professor in Ecology and Evolutionary Biology and curator of vertebrates at the CU Museum of Natural History. The name quote and the “distinctive specimen” quote are used in the lesson. Skull about half an inch; shrew about 3 inches long; weighs less than a nickel; one of the smallest mammals known. Nine animals so far, between 7,600 and 8,500 feet in the San Juan Mountains. McCain says that suggests a rare species and likely the smallest range among Colorado mammals, and that more surveys are planned. The previous new U.S. land mammal from newly collected specimens, rather than a genetic split of a known species, was the pocket mouse Perognathus collis, found in Texas in 1938. The lesson counts 1938 to 2026 as 88 years. The page’s Flickr photograph of a common shrew was not used. The skull photograph was not used.",
+    "anchor": "shrew-hello"
+  },
+  {
     "id": "nasa-imap-new-structures",
     "author": "Johnson-Groh, Mara",
     "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
