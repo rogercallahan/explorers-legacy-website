@@ -50,7 +50,8 @@ def header(title):
 <main id="main-content" tabindex="-1">'''
 
 def footer():
-    return '''</main><footer><a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p><p>© 2026 Explorers Legacy Studios LLC</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'''
+    shop = '''<nav class="footer-support" aria-label="Shop and support"><a href="https://explorerslegacy.etsy.com" target="_blank" rel="noopener noreferrer"><span class="footer-support-label">Etsy Shop</span><span class="footer-support-detail">STEAM printable packs &amp; Explorer Journals</span><span class="visually-hidden"> (opens in a new tab)</span></a><a href="https://buymeacoffee.com/explorerslegacy" target="_blank" rel="noopener noreferrer"><span class="footer-support-label">Buy Me a Coffee</span><span class="footer-support-detail">Support the next adventure</span><span class="visually-hidden"> (opens in a new tab)</span></a></nav>'''
+    return '</main><footer>' + shop + '<a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p><p>© 2026 Explorers Legacy Studios LLC</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'
 
 def expedition(item):
     e = {k: ESC(v) if isinstance(v, str) else v for k, v in item.items()}
