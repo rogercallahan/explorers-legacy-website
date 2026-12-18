@@ -1,5 +1,35 @@
 [
   {
+    "id": "nasa-osiris-apex-ocean-glint",
+    "author": "Elliott, Christian",
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+    "date": "16 Dec. 2026",
+    "supports": "NASA Science article by Christian Elliott, 16 Dec. 2026. OSIRIS-APEX means Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer. The page says the spacecraft was previously named OSIRIS-REx. During a 2025 gravity assist on the way to the near-Earth asteroid Apophis, it looked back at Earth. Data collection started about 10 million miles away, with Earth between the Sun and the spacecraft, so a crescent Earth was lit. The page calls that angle ideal for ocean glint, like waves mirroring the Sun near sunset. PolyCam images begin on 21 Aug. 2025 at about 10 million miles. Amy Simon, OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, said that as the spacecraft approached, Earth filled a percent of the field of view, and that the visible and infrared spectrometer returned a clear signal that included sunlight glinting off the oceans, confirmed by the cameras. The lesson says about one percent and millions of miles. Tyler Robinson of the University of Arizona, a co-author, calls the work “Pale Blue Dot science.” The page says a future telescope would see pinpricks of reflected light, not detailed surface views. The lesson says a tiny pinprick, not a close-up map. The measurements help refine models for the Habitable Worlds Observatory concept, a space telescope that would study the atmospheres of rocky, Earth-like exoplanets in the habitable zones of Sun-like stars. The lesson says Earth-like exoplanets around Sun-like stars. NASA says it is laying the groundwork for that concept. The lesson calls it a mission concept in early planning. Two more Earth gravity assists are set for 2027 and 2029, in different seasons, so later data can refine the models. Seasonal change includes vegetation, sea ice extent, and cloud cover. The lesson also names land, and says these can hide or mix with the ocean’s shine. The page shows PolyCam and StowCam pictures. The lesson names those cameras. The StowCam caption describes a 24 Sept. 2025 view of the Moon and Earth. No new image was added to the Learn page.",
+    "anchor": "glint-hello"
+  },
+  {
+    "id": "nature-osiris-apex-earth-analogue",
+    "author": "Simon, A. A., Robinson, T. D., Mayorga, L. C., Garcia, R., DellaGiustina, D. N., Golish, D. R., Guzewich, S. D., Kaplan, H. H., Nolan, M. C., Polit, A. T., & Westermann, M. M.",
+    "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+    "site": "Nature",
+    "url": "https://doi.org/10.1038/s41586-026-11395-6",
+    "date": "16 Dec. 2026",
+    "supports": "Peer-reviewed paper in Nature, published 16 Dec. 2026. First author A. A. Simon, NASA Goddard Space Flight Center, Greenbelt, Maryland. Co-authors include T. D. Robinson of the University of Arizona. In 2025 the spacecraft recorded visible and near-infrared spectra of Earth at phase angles above 90 degrees. At those high Sun–Earth–observer angles, reflectance increases toward longer infrared wavelengths, which the paper says can be partially attributed to ocean glint. Near-simultaneous camera images support that reading. The lesson says partly linked and partly attributable. The campaign ran from 21 Aug. to 18 Sept. 2025, with a later calibration view on 24 Sept. 2025. The paper names PolyCam and MapCam. The lesson names PolyCam and StowCam, the cameras shown on the NASA Science page, and does not name MapCam. Later Earth observations are planned for 2027 (spring) and 2029 (winter). Clouds, land, snow, and seasonal vegetation change the full-disk spectrum. “Hide or mix with the ocean’s shine” is the lesson’s wording. The paper treats ocean glint on an exoplanet as a signature a future telescope might look for. The lesson leaves out model-fit numbers, fill-factor corrections, and the note that the 115-degree view missed part of Earth’s disk.",
+    "anchor": "glint-hello"
+  },
+  {
+    "id": "sciencenews-alien-ocean-glint",
+    "author": "Bartels, Meghan",
+    "title": "An alien ocean’s glint could lead us to a habitable world",
+    "site": "Science News",
+    "url": "https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable",
+    "date": "16 Dec. 2026",
+    "supports": "Science News article by Meghan Bartels, 16 Dec. 2026. A practice look for Earth’s ocean shine, as a way to prepare for habitable worlds. OSIRIS-APEX began as OSIRIS-REx and in 2023 delivered samples from the asteroid Bennu. It is on a winding path to Apophis that includes three flybys using Earth’s gravity. Observations began 21 Aug. 2025 at some 16 million kilometers, when Earth looked half lit, and continued through 25 Sept. 2025, when Earth was a crescent about 3 million kilometers away. The lesson says about 16 million kilometers and a partial or crescent Earth. A spectrometer splits light by wavelength. The page says scientists cannot yet observe an Earth-sized planet outside our solar system directly. The lesson says telescopes cannot directly image an Earth-sized planet around another star. The page says Apophis makes a close pass of Earth in April 2029. It does not print the years 2027 and 2029 for the later flybys. Those years are on the NASA Science page and in the Nature paper. August and September 2025 images show sunglint on the ocean. No photograph was added to the Learn page.",
+    "anchor": "glint-hello"
+  },
+  {
     "id": "jmammal-sorex-miipuvuchi",
     "author": "McCain, C. M., Pittman, C., Li, J., & St Laurent, R. A.",
     "title": "Describing a newly discovered mammal (Eulipotyphla, Soricidae, Sorex) from Southwest Colorado",
