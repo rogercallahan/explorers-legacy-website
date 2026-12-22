@@ -1,5 +1,35 @@
 [
   {
+    "id": "nasa-hubble-haumea-interior",
+    "author": "NASA Hubble Mission Team",
+    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+    "date": "21 Dec. 2026",
+    "supports": "NASA Science article by the NASA Hubble Mission Team, Goddard Space Flight Center, 21 Dec. 2026. Hubble data spanning 20 years is helping unscramble some of the nature of the egg-shaped dwarf planet Haumea. Haumea lies beyond the orbit of Neptune in the Kuiper Belt. Its rotation period is approximately 3.9 hours, almost as fast as it can spin without flying apart. Its equator measures 1,250 miles (16% the width of Earth) but its height is only half that. The lesson says about 1,250 miles, about 16 percent, and only about half as tall as it is wide at the equator. A team led by Ben Proudfoot of the University of Central Florida in Orlando tracked the movements of Haumea’s two known moons over time and confirmed that Haumea’s interior is differentiated, possibly with a thick ice mantle and a rocky core, a little like the white and yolk of an egg. Results published Monday in The Astrophysical Journal Letters; Monday was 21 Dec. 2026. Darin Ragozzine of Brigham Young University in Provo, Utah, a coauthor, said scientists had long thought Haumea had a layered structure but never had quantitative evidence. The team analyzed archival and new Hubble data. The moons progress through slightly elliptical orbits while being pulled by Haumea, which conveys information about the moons’ masses and the shape of Haumea’s gravitational field. Proudfoot is quoted: “Measuring the moons’ orbits allows us to infer how flattened Haumea’s gravitational field is, which carries information about what the distribution of mass is like inside Haumea.” The lesson paraphrases that sentence. Haumea is too small and too distant to be photographed directly. Stellar occultation: Haumea passed in front of a distant star and blocked its light; timing when the star winks out and back into sight measures Haumea’s width, and observations from different locations built a full 3D picture showing the flattened egg shape. Knowing the physical shape and the gravitational field shape helped narrow the interior models. Ragozzine said the measurement really hasn’t been done for other outer solar system objects, not even Pluto, because Charon has a circular orbit, and that Haumea being flattened, rotating fast, and having moons on elliptical orbits makes it easier; “We were only able to get this measurement with Hubble.” One-layer models do not work. Two-layer models fit a little bit better, broadly a dense, rocky core and an outer layer of ice about one hundred miles thick. Frozen-in figure scenario: Haumea used to be hotter and spin faster, and later cooled and froze into its current shape, keeping a bulge despite its now-slower spin rate. The differentiated structure raises the question of whether Haumea was an ocean world; Haumea has similar conditions to Europa and Enceladus, both thought to host subsurface oceans; perhaps Haumea sustained a subsurface ocean for potentially hundreds of millions of years. Proudfoot: “Our study can’t begin to tackle that question, but it seems clear that there was likely a long period of liquid water considering Haumea’s differentiation.” The page shows artist’s concepts credited to Artwork: NASA, ESA, CSA, Ralf Crawford (STScI). No new image was added to the Learn page.",
+    "anchor": "haumea-hello"
+  },
+  {
+    "id": "arxiv-haumea-rocky-core",
+    "author": "Proudfoot, Benjamin, Ragozzine, Darin, Grundy, Will, Rommel, Flavia L., & Holler, Bryan J.",
+    "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
+    "site": "arXiv",
+    "url": "https://arxiv.org/abs/2609.36037",
+    "date": "28 Sept. 2026",
+    "supports": "Preprint of the study, arXiv:2609.36037v1, posted 28 Sept. 2026. Authors Benjamin Proudfoot and Flavia L. Rommel (Florida Space Institute, University of Central Florida), Darin Ragozzine (Brigham Young University), Will Grundy (Northern Arizona University), and Bryan J. Holler (Space Telescope Science Institute). The team fit a new dynamical model to two decades of precise Hubble Space Telescope astrometry and simultaneously measured Haumea’s dynamical oblateness, J2, and the masses of its satellites. The abstract says the J2 measurement combined with occultation-derived shape models conclusively shows that Haumea has a dense rocky core overlaid with an ice-rich mantle. It also says the current dataset is not constraining enough to fully determine the detailed internal structure (core/mantle density, two-layer vs. three-layer, etc.), that there is a slight preference for models where Haumea retains a frozen-in fossil figure but more data are needed to statistically confirm this, and that future observations of the satellite system and of stellar occultations are needed to fully test this hypothesis. The lesson says the data are not enough to pin down the detailed inner structure and names those open details. The preprint date is the arXiv posting date, not the journal publication date.",
+    "anchor": "haumea-hello"
+  },
+  {
+    "id": "iop-haumea-rocky-core",
+    "author": "Proudfoot, Benjamin, et al.",
+    "title": "The Dense, Rocky Core of Haumea Revealed by Satellite Dynamics",
+    "site": "The Astrophysical Journal Letters (IOPscience)",
+    "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aeace2",
+    "date": "21 Dec. 2026",
+    "supports": "Journal record for the study, Benjamin Proudfoot et al., The Astrophysical Journal Letters, volume 1014, L1, DOI 10.3847/2041-8213/aeace2. The IOPscience listing, seen in search results on 22 Dec. 2026, shows “Published 2026 December 21” and the citation year 2027. The IOPscience page itself returned an error when fetched on 22 Dec. 2026, so the full journal text was not read; the study’s content was checked against the arXiv preprint of the same title and the NASA Science article. The listing is used for the publication date, the journal name, and the DOI.",
+    "anchor": "haumea-hello"
+  },
+  {
     "id": "nasa-osiris-apex-ocean-glint",
     "author": "Elliott, Christian",
     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
