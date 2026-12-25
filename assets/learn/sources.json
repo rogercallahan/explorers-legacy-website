@@ -1,5 +1,25 @@
 [
   {
+    "id": "nasa-iss-thermal-spacewalk",
+    "author": "Garcia, Mark A.",
+    "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
+    "site": "NASA Space Station Blog",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+    "date": "24 Dec. 2026",
+    "supports": "NASA Space Station blog post by Mark A. Garcia, 24 Dec. 2026. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk concluded their Christmas Eve spacewalk outside the International Space Station at 1:42 p.m. EST (12:42 p.m. CT) after 6 hours and 20 minutes. They removed two of four quick-disconnect fluid lines carrying ammonia for cooling from the failed pump module, hit a stuck spool positioning device clamp on the third, did not attempt the fourth, photographed the device for ground engineers, disconnected three of five electrical connectors, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar. NASA is planning one or more additional spacewalks for the replacement and is re-evaluating the planning dates. It was Menon’s sixth spacewalk, Kutryk’s third, and the 287th spacewalk supporting ISS assembly, maintenance, and upgrades. No new image was added to the Learn page.",
+    "anchor": "iss-walk-hello"
+  },
+  {
+    "id": "csa-kutryk-third-spacewalk",
+    "author": "Canadian Space Agency",
+    "title": "Joshua Kutryk will head outside the International Space Station for a third time",
+    "site": "Canadian Space Agency",
+    "url": "https://www.asc-csa.gc.ca/eng/news/articles/2026/2026-12-23-joshua-kutryk-wil--head-outside-international-space-station-for-third-time.asp",
+    "date": "23 Dec. 2026",
+    "supports": "Canadian Space Agency news article, 23 Dec. 2026. On 21 Dec. 2026, one of the International Space Station’s two external cooling loops that help regulate equipment temperatures unexpectedly shut down. Teams took precautions including shutting down nonessential equipment to reduce cooling demands; the crew stayed safe and the station remained stable. CSA noted that a follow-up spacewalk was targeted for 26 Dec. 2026 and a possible third spacewalk for 29 Dec. 2026 prior to the Christmas Eve spacewalk.",
+    "anchor": "iss-walk-cooling"
+  },
+  {
     "id": "nasa-osiris-apex-ocean-glint",
     "author": "Elliott, Christian",
     "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
