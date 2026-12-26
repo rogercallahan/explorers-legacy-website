@@ -80,6 +80,9 @@ class ReleaseChecks(unittest.TestCase):
         manifest, digest = release.stage_site(SITE, self.root / 'stage')
         paths = {m['path'] for m in manifest}
         self.assertTrue(set(release.PAGES).issubset(paths))
+        self.assertTrue(set(release.SITE_ROOT_FILES).issubset(paths))
+        verification = (self.root / 'stage' / 'googlecffd600369485680.html').read_bytes()
+        self.assertEqual(verification, b'google-site-verification: googlecffd600369485680.html\n')
         self.assertFalse(any(p.startswith(('.github', 'scripts')) for p in paths))
         self.assertEqual(len(digest), 64)
 

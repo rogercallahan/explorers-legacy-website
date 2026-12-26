@@ -4,6 +4,9 @@ from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 
 PAGES = ('index.html', 'about.html', 'learn.html', 'sources.html', 'signals-in-the-sky.html')
+# Search Console HTML verification must be copied into the staged site root.
+# The Pages workflow publishes only this staged payload, not the repository root.
+SITE_ROOT_FILES = ('googlecffd600369485680.html',)
 RECORD = '.els-release-readiness.json'
 
 class Document(HTMLParser):
@@ -83,7 +86,7 @@ def readiness(root, candidate):
 
 def stage_site(root, dest):
     dest.mkdir(parents=True, exist_ok=False)
-    for name in (*PAGES, 'assets', 'expeditions'):
+    for name in (*PAGES, *SITE_ROOT_FILES, 'assets', 'expeditions'):
         source = root / name
         if source.is_symlink() or (source.is_dir() and any(p.is_symlink() for p in source.rglob('*'))):
             raise ValueError('Website payload must not contain symbolic links')
