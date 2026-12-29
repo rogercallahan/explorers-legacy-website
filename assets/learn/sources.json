@@ -695,5 +695,165 @@
     "url": "https://warwick.ac.uk/news/pressreleases/astronomers-reveal-true-colours-of-white-dwarf-stars/",
     "supports": "WD J1330+6435, modeled green appearance, atmospheric absorption, and spectra interpreted through human color vision modeling.",
     "anchor": "first-green-star"
+  },
+  {
+    "id": "rsc-gold",
+    "author": "Royal Society of Chemistry",
+    "title": "Gold",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/79/gold",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Gold is chemically unreactive, although it dissolves in aqua regia. RSC lists gold as non-toxic. The Can You Lick It? quiz uses this for the museum-gold safety question and never treats licking as a test.",
+    "anchor": "lick-1"
+  },
+  {
+    "id": "rsc-mercury",
+    "author": "Royal Society of Chemistry",
+    "title": "Mercury",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/80/mercury",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Mercury is a liquid silvery metal. Higher doses are toxic, and methylmercury is particularly dangerous.",
+    "anchor": "lick-2"
+  },
+  {
+    "id": "rsc-sodium",
+    "author": "Royal Society of Chemistry",
+    "title": "Sodium",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/11/sodium",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Sodium is a soft metal that tarnishes in air and reacts vigorously with water.",
+    "anchor": "lick-3"
+  },
+  {
+    "id": "rsc-helium",
+    "author": "Royal Society of Chemistry",
+    "title": "Helium",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/2/helium",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Helium is a colourless, odourless, totally unreactive gas. RSC says it is non-toxic. The quiz still does not invite anyone to breathe helium on purpose.",
+    "anchor": "lick-4"
+  },
+  {
+    "id": "rsc-carbon",
+    "author": "Royal Society of Chemistry",
+    "title": "Carbon",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/6/carbon",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Carbon is essential to life because it can form a huge variety of chains. Pure forms include graphite and diamond.",
+    "anchor": "lick-5"
+  },
+  {
+    "id": "rsc-chlorine",
+    "author": "Royal Society of Chemistry",
+    "title": "Chlorine",
+    "site": "RSC Periodic Table",
+    "url": "https://periodic-table.rsc.org/element/17/chlorine",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Chlorine is a yellowy-green dense gas with a choking smell. Chlorine gas is very poisonous.",
+    "anchor": "lick-6"
+  },
+  {
+    "id": "iau-2006-planet-vote",
+    "author": "International Astronomical Union",
+    "title": "IAU 2006 General Assembly: Result of the IAU Resolution votes",
+    "site": "IAU",
+    "url": "https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx",
+    "date": "24 Aug. 2006",
+    "supports": "Published 24 August 2006 in Prague. A planet orbits the Sun, is nearly round, and has cleared its orbital neighbourhood. The Solar System has eight planets. Dwarf planets include Ceres, Pluto, and 2003 UB313.",
+    "anchor": "pluto-1"
+  },
+  {
+    "id": "iau-resolution-b5-b6",
+    "author": "International Astronomical Union",
+    "title": "Resolutions B5 and B6: Definition of a Planet in the Solar System and Pluto",
+    "site": "IAU",
+    "url": "https://iauarchive.eso.org/static/resolutions/Resolution_GA26-5-6.pdf",
+    "date": "2006",
+    "supports": "Resolution text: planet and dwarf-planet definitions, and the statement that Pluto is a dwarf planet and prototype of a new category of trans-Neptunian objects.",
+    "anchor": "pluto-2"
+  },
+  {
+    "id": "nasa-pluto",
+    "author": "NASA Science",
+    "title": "Pluto",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Pluto was reclassified as a dwarf planet in 2006, is in the Kuiper Belt, and was visited by New Horizons in 2015.",
+    "anchor": "pluto-5"
+  },
+  {
+    "id": "nasa-pluto-facts",
+    "author": "NASA Science",
+    "title": "Pluto Facts",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "IAU reclassified Pluto because other objects might cross its orbit. Pluto has five known moons; Charon is the largest.",
+    "anchor": "pluto-3"
+  },
+  {
+    "id": "nasa-meteors-meteorites",
+    "author": "NASA Science",
+    "title": "Earth's Meteoroids, Meteors, and Meteorites",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Meteoroid in space, meteor in the atmosphere, meteorite on the ground. A meteor shower is several meteors per hour.",
+    "anchor": "meteors-1"
+  },
+  {
+    "id": "nasa-meteor-showers",
+    "author": "NASA Science",
+    "title": "Meteor Showers",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Showers occur as Earth passes through comet debris and, in a few cases, asteroid debris. Lists Quadrantids active 28 Dec. 2026 to 12 Jan. 2027, peak night 3-4 Jan. 2027.",
+    "anchor": "meteors-3"
+  },
+  {
+    "id": "nasa-quadrantids",
+    "author": "NASA Science",
+    "title": "Quadrantids Meteor Shower",
+    "site": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Origin 2003 EH1; radiant Bootes, originally Quadrans Muralis; peak night Jan 3-4, 2027; short peak of a few hours.",
+    "anchor": "meteors-4"
+  },
+  {
+    "id": "nasa-space-place-meteor-shower",
+    "author": "NASA Space Place",
+    "title": "What Is a Meteor Shower?",
+    "site": "NASA Space Place",
+    "url": "https://spaceplace.nasa.gov/meteor-shower/en/",
+    "date": "28 July 2025",
+    "supports": "Meteor shower definition, radiant perspective, and watching tips: lie down, relax the eyes, do not stare at one spot, be patient.",
+    "anchor": "meteors-6"
+  },
+  {
+    "id": "lnt-seven-principles",
+    "author": "Leave No Trace Center for Outdoor Ethics",
+    "title": "The 7 Principles of Leave No Trace",
+    "site": "Leave No Trace",
+    "url": "https://lnt.org/why/7-principles/",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "The seven Leave No Trace principles used in the virtual hunt primer.",
+    "anchor": "geocache-primer"
+  },
+  {
+    "id": "geocaching-hiding-guidelines",
+    "author": "Geocaching HQ",
+    "title": "Geocache hiding guidelines",
+    "site": "Geocaching.com",
+    "url": "https://www.geocaching.com/play/guidelines",
+    "date": "Accessed 29 Dec. 2026",
+    "supports": "Do not bury caches, do not damage property, and do not harm plants or animals. Used in the virtual hunt primer.",
+    "anchor": "geocache-primer"
   }
 ]

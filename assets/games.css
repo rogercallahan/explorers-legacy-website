@@ -1,0 +1,138 @@
+/* Games hub, quiz player, and virtual hunt. Brand colors match the rest of the site. */
+.games-main { max-width: 1040px; }
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin: 24px 0 8px;
+}
+.game-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 220px;
+  padding: 22px;
+  border: 1px solid rgba(47, 182, 176, 0.28);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(27, 79, 114, 0.28), rgba(7, 19, 31, 0.92));
+}
+.game-card h2, .game-card h3 { margin: 0; color: #f4ebd2; font-size: 1.25rem; }
+.game-card p { margin: 0; }
+.game-card .button, .quiz-actions .button, .hunt-actions .button, .certificate-actions .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+}
+.button-primary { background: #d4af37; color: #0d1b2a; }
+.button-secondary { border: 1px solid #65d7d0; color: #65d7d0; background: #071320; }
+.coming-soon {
+  border-style: dashed;
+  opacity: 0.92;
+}
+.coming-soon .status-pill {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border: 1px solid #d4af37;
+  border-radius: 999px;
+  color: #d4af37;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.quiz-panel, .hunt-panel, .clue-station, .privacy-note, .family-note {
+  margin: 22px 0;
+  padding: 20px;
+  border: 1px solid #40515d;
+  border-radius: 14px;
+  background: #102335;
+}
+.clue-station { border-color: rgba(212, 175, 55, 0.55); }
+.quiz-choices { display: grid; gap: 10px; margin: 16px 0; padding: 0; border: 0; }
+.quiz-choices label, .clue-station label {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #657785;
+  border-radius: 10px;
+  background: #071320;
+}
+.quiz-choices input, .clue-station input[type="text"] {
+  min-width: 22px;
+  min-height: 22px;
+}
+.clue-station button, .privacy-note button, .hunt-panel button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #d4af37;
+  border-radius: 999px;
+  background: #d4af37;
+  color: #0d1b2a;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.clue-station input[type="text"] {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid #657785;
+  border-radius: 8px;
+  background: #071320;
+  color: #f4ebd2;
+  font: inherit;
+}
+.quiz-feedback, .clue-feedback { margin-top: 14px; }
+.quiz-feedback[data-result="correct"], .clue-feedback[data-result="correct"] { color: #9ee0c8; }
+.quiz-feedback[data-result="try"], .clue-feedback[data-result="try"] { color: #f4ebd2; }
+.quiz-progress, .hunt-progress { color: #c6b987; font-size: 0.95rem; }
+.quiz-actions, .hunt-actions, .certificate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+.source-list { padding-left: 1.2rem; }
+.source-list li { margin: 8px 0; }
+.certificate {
+  margin: 24px 0;
+  padding: 28px 22px;
+  border: 3px solid #d4af37;
+  border-radius: 12px;
+  background: #0d1b2a;
+  text-align: center;
+}
+.certificate h2 { color: #d4af37; }
+.hunt-steps { padding-left: 1.2rem; }
+.hunt-steps li { margin: 10px 0; }
+.hunt-steps .solved { color: #9ee0c8; }
+button:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 3px;
+}
+@media (max-width: 520px) {
+  .game-card { min-height: 0; }
+  .quiz-actions .button, .hunt-actions .button, .certificate-actions .button, .game-card .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  header, footer, .skip-link, .social-links, .no-print, nav { display: none !important; }
+  .certificate { border-color: #000; background: #fff; color: #000; }
+  .certificate h2, .certificate p { color: #000; }
+}

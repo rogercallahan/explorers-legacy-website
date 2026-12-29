@@ -1204,10 +1204,12 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
   .shop-support-choice, .footer-support a { width: 100%; max-width: none; }
 }
 </style>
+<link rel="stylesheet" href="assets/social-footer.css">
+<link rel="stylesheet" href="assets/games.css">
 </head>
 
 
-<body>
+<body data-asset-prefix="">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
 
@@ -1254,7 +1256,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
         Home
       </a>
 
-      <a href="#games">
+      <a href="games.html">
         Games
       </a>
 
@@ -1322,7 +1324,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 
           <a
             class="button button-primary"
-            href="#games"
+            href="games.html"
           >
             Begin Your Journey
           </a>
@@ -1418,6 +1420,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
             create, and discover new paths forward.
 
           </p>
+<p style="margin-top:20px"><a class="button button-secondary" href="games.html">Open the Games hub</a></p>
 
         </article>
 
@@ -1507,7 +1510,22 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 
     </section>
 
-  </main>
+  
+<section class="clue-station" id="quill-clue-cipher" data-clue-id="clue-cipher">
+  <p class="eyebrow">Virtual hunt · Clue 1 · Technology</p>
+  <h2>The Case of Professor Quill’s Lost Journal</h2>
+  <p>Professor Quill hid a note here. Each letter was moved forward by 3 in the alphabet. Decode <strong>FXULRVLWB</strong>.</p>
+  <form>
+    <label for="clue-cipher-answer">Decoded word</label>
+    <input id="clue-cipher-answer" name="clue-answer" type="text" autocomplete="off">
+    <details><summary>Hint</summary><p>A becomes D, B becomes E, and so on. Move each cipher letter back by 3.</p></details>
+    <p><button type="submit">Check this clue</button></p>
+  </form>
+  <p class="clue-feedback" role="status" aria-live="polite" hidden></p>
+  <p class="clue-next" hidden><a href="learn.html#quill-clue-orion">Open clue 2 on the Learn page</a></p>
+  <p><a href="hunt.html">Back to the hunt trail</a></p>
+</section>
+</main>
 
 
   <!-- =======================================================
@@ -1550,7 +1568,66 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 
     </div>
 
-  </footer>
+  <nav class="social-links" aria-label="Explorers Legacy Studios social, shop, and email links">
+  <p class="social-links-label">Explorers Legacy Studios</p>
+  <ul>
+    <li>
+      <a href="https://www.youtube.com/@ExplorersLegacyStudios" target="_blank" rel="noopener noreferrer" aria-label="YouTube, @ExplorersLegacyStudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="12" rx="3"></rect><path d="M11 9.5v5l4.5-2.5z" fill="#d4af37" stroke="none"></path></svg>
+        <span class="social-handle">@ExplorersLegacyStudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.tiktok.com/@explorerslegacystudios" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @explorerslegacystudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4v9.2a3.7 3.7 0 1 1-2.6-3.54"></path><path d="M14 7.2c1.1 1.5 2.6 2.4 4.4 2.6"></path></svg>
+        <span class="social-handle">@explorerslegacystudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/explorerslegacystudios" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @explorerslegacystudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="3.4"></circle><circle cx="16.6" cy="7.4" r="0.8" fill="#d4af37" stroke="none"></circle></svg>
+        <span class="social-handle">@explorerslegacystudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/ExplorersLegacyStudios" target="_blank" rel="noopener noreferrer" aria-label="Facebook, ExplorersLegacyStudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6L16 12h-3V10c0-.6.4-1 1-1z"></path></svg>
+        <span class="social-handle">ExplorersLegacyStudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://x.com/ExplorersLegacy" target="_blank" rel="noopener noreferrer" aria-label="X, @ExplorersLegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+        <span class="social-handle">@ExplorersLegacy</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://explorerslegacy.etsy.com" target="_blank" rel="noopener noreferrer" aria-label="Etsy shop, explorerslegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 11H7L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+        <span class="social-handle">Etsy shop</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://buymeacoffee.com/explorerslegacy" target="_blank" rel="noopener noreferrer" aria-label="Buy Me a Coffee, explorerslegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9z"></path><path d="M16 10h2.2A2.8 2.8 0 0 1 21 12.8 2.8 2.8 0 0 1 18.2 15.6H16"></path><path d="M8 5c.4.8.4 1.4 0 2M12 5c.4.8.4 1.4 0 2"></path></svg>
+        <span class="social-handle">Buy Me a Coffee</span>
+      </a>
+    </li>
+    <li>
+      <a href="mailto:info@explorerslegacystudios.com" aria-label="Email info@explorerslegacystudios.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="2"></rect><path d="M4 8l8 6 8-6"></path></svg>
+        <span class="social-handle">info@explorerslegacystudios.com</span>
+      </a>
+    </li>
+  </ul>
+  <p class="social-website-bar"><a href="https://explorerslegacystudios.com">explorerslegacystudios.com</a></p>
+  <!-- Get it on Google Play badge for the Storm Explorer app. Not live yet; leave hidden.
+  <p class="google-play-slot">
+    <a href="https://play.google.com/store/apps/details?id=com.explorerslegacystudios.stormexplorer" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play, Storm Explorer, opens in a new tab">Get it on Google Play</a>
+  </p>
+  -->
+</nav>
+</footer>
 
 
 
@@ -1570,6 +1647,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
      Purpose: hide the "new articles" dot after this browser opens it.
      It stores no name, account, or location. It remains until that version
      changes or the reader clears site data for this browser. -->
-<script>(function(){var link=document.getElementById("learn-newest-link");if(!link)return;var dot=link.querySelector(".new-content-dot");var key="els-learn-seen";var version=link.dataset.contentVersion;var seen=false;function update(){try{seen=localStorage.getItem(key)===version;}catch(e){}dot.hidden=seen;link.setAttribute("href",seen?"learn.html":link.dataset.newestUrl);link.title=seen?"Explore Learn articles":"New Learn articles available";link.setAttribute("aria-label",seen?"Learn":"Learn: newest articles");}update();window.addEventListener("pageshow",update);link.addEventListener("click",function(){seen=true;dot.hidden=true;try{localStorage.setItem(key,version);}catch(e){}setTimeout(update,0);});})();</script></body>
+<script>(function(){var link=document.getElementById("learn-newest-link");if(!link)return;var dot=link.querySelector(".new-content-dot");var key="els-learn-seen";var version=link.dataset.contentVersion;var seen=false;function update(){try{seen=localStorage.getItem(key)===version;}catch(e){}dot.hidden=seen;link.setAttribute("href",seen?"learn.html":link.dataset.newestUrl);link.title=seen?"Explore Learn articles":"New Learn articles available";link.setAttribute("aria-label",seen?"Learn":"Learn: newest articles");}update();window.addEventListener("pageshow",update);link.addEventListener("click",function(){seen=true;dot.hidden=true;try{localStorage.setItem(key,version);}catch(e){}setTimeout(update,0);});})();</script><script src="assets/games.js" defer></script>
+</body>
 
 </html>

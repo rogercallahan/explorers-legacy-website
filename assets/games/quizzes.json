@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "owner": "Explorers Legacy Studios LLC",
+  "reviewed": "29 Dec. 2026",
+  "youtube_channel": "https://www.youtube.com/@ExplorersLegacyStudios",
+  "quizzes": [
+    {
+      "id": "lick-it",
+      "title": "Can You Lick It?",
+      "eyebrow": "Science · Periodic table safety",
+      "summary": "A playful look at which elements are safer to study and which ones belong only in a lab. This quiz never asks anyone to lick, taste, or touch a chemical.",
+      "safety": "Do not lick, taste, or handle unknown materials. Ask a trusted adult before any science activity. Lab samples stay in the lab.",
+      "video_note": "Watch Explorers Legacy Studios videos with a trusted adult. Opening YouTube leaves this site. YouTube has its own privacy practices.",
+      "sources": [
+        "rsc-gold",
+        "rsc-mercury",
+        "rsc-sodium",
+        "rsc-helium",
+        "rsc-carbon",
+        "rsc-chlorine"
+      ],
+      "questions": [
+        {
+          "id": "lick-1",
+          "prompt": "A shiny yellow metal sits in a museum case. The Royal Society of Chemistry says gold is chemically unreactive and non-toxic. What is the careful Explorer choice?",
+          "choices": [
+            "Lick the museum gold to test the fact.",
+            "Look, read the label, and leave the gold where it is.",
+            "Take a flake home for a taste test."
+          ],
+          "answer": 1,
+          "why": "Gold is chemically unreactive and the Royal Society of Chemistry lists it as non-toxic, but a museum sample is still not food. Looking and reading keep the Explorer and the exhibit safe. This quiz never treats licking as a test."
+        },
+        {
+          "id": "lick-2",
+          "prompt": "Mercury is a silvery metal that is liquid at room temperature. What does the Royal Society of Chemistry say about higher doses of mercury?",
+          "choices": [
+            "Mercury is a safe kitchen spice.",
+            "Mercury is toxic in higher doses, and methylmercury is particularly dangerous.",
+            "Mercury becomes harmless if it looks shiny."
+          ],
+          "answer": 1,
+          "why": "The Royal Society of Chemistry says mercury has no known biological role. Tiny amounts can appear in food, but much higher doses are toxic. Methylmercury is particularly dangerous and can build up in fish."
+        },
+        {
+          "id": "lick-3",
+          "prompt": "Sodium metal meets water in a teacher demonstration behind a safety shield. What happens, according to the Royal Society of Chemistry?",
+          "choices": [
+            "Sodium dissolves quietly, like sugar.",
+            "Sodium reacts vigorously with water.",
+            "Sodium turns into gold leaf."
+          ],
+          "answer": 1,
+          "why": "Sodium is a soft metal that tarnishes within seconds in air and reacts vigorously with water. That reaction can produce hydrogen gas that may burst into flame. It is a demonstration for trained adults, not a tasting activity."
+        },
+        {
+          "id": "lick-4",
+          "prompt": "Helium fills a party balloon. Which statement matches the Royal Society of Chemistry page?",
+          "choices": [
+            "Helium is a colourless, odourless gas that is totally unreactive, and it is non-toxic.",
+            "Helium is a yellow-green poison gas.",
+            "Helium is a liquid metal that dissolves gold."
+          ],
+          "answer": 0,
+          "why": "Helium is a colourless, odourless, totally unreactive gas, and the Royal Society of Chemistry says it is non-toxic. Breathing helium on purpose is still unsafe because it can crowd out the oxygen a person needs. The quiz is about the element facts, not a dare."
+        },
+        {
+          "id": "lick-5",
+          "prompt": "A pencil mark and a diamond ring can both contain carbon. What does the Royal Society of Chemistry say about carbon and life?",
+          "choices": [
+            "Carbon is essential to life because it can form a huge variety of chains.",
+            "Carbon exists only as diamond.",
+            "Carbon is a noble gas used in balloons."
+          ],
+          "answer": 0,
+          "why": "Carbon is essential to life because it can form a huge variety of chains of different lengths. Pure forms include graphite, diamond, fullerenes, and graphene. A pencil mark is graphite, not a reason to chew the pencil as a chemistry test."
+        },
+        {
+          "id": "lick-6",
+          "prompt": "Chlorine gas is yellowy-green. How does the Royal Society of Chemistry describe it?",
+          "choices": [
+            "A sweet perfume used in cakes.",
+            "A toxic gas with a choking smell. Chlorine gas is very poisonous.",
+            "A harmless noble gas."
+          ],
+          "answer": 1,
+          "why": "Chlorine is a yellowy-green dense gas with a choking smell. The Royal Society of Chemistry says chlorine gas is very poisonous and has been used as a chemical weapon. Compounds such as table salt are a different substance from chlorine gas. Never sniff or taste lab chemicals."
+        }
+      ]
+    },
+    {
+      "id": "pluto",
+      "title": "Pluto: Planet or Not?",
+      "eyebrow": "Space · IAU 2006 definition",
+      "summary": "Pluto is still a real world in the Kuiper Belt. In 2006 the International Astronomical Union placed it in the dwarf-planet class. This quiz uses that definition and NASA facts.",
+      "safety": "This is a reading and thinking quiz. Night-sky looking needs a trusted adult, warm clothes, and a safe place to stand.",
+      "video_note": "Watch Explorers Legacy Studios videos with a trusted adult. Opening YouTube leaves this site. YouTube has its own privacy practices.",
+      "sources": [
+        "iau-2006-planet-vote",
+        "iau-resolution-b5-b6",
+        "nasa-pluto",
+        "nasa-pluto-facts"
+      ],
+      "questions": [
+        {
+          "id": "pluto-1",
+          "prompt": "On what date did the International Astronomical Union publish the result of the 2006 planet-definition votes in Prague?",
+          "choices": [
+            "24 August 2006",
+            "4 July 2015",
+            "1 January 1930"
+          ],
+          "answer": 0,
+          "why": "The IAU news release, “IAU 2006 General Assembly: Result of the IAU Resolution votes,” was published on 24 August 2006 in Prague. That is the date of the vote result, not the date Pluto was discovered."
+        },
+        {
+          "id": "pluto-2",
+          "prompt": "Under the IAU definition used in 2006, which three things must a Solar System planet do?",
+          "choices": [
+            "Orbit Earth, have rings, and glow in the dark.",
+            "Orbit the Sun, be nearly round, and clear the neighbourhood around its orbit.",
+            "Be larger than Earth and have at least one moon."
+          ],
+          "answer": 1,
+          "why": "IAU Resolution 5A says a planet is in orbit around the Sun, has enough mass for a nearly round shape, and has cleared the neighbourhood around its orbit. Size alone is not the test."
+        },
+        {
+          "id": "pluto-3",
+          "prompt": "Why did the IAU place Pluto in the dwarf-planet class?",
+          "choices": [
+            "Pluto vanished from the sky.",
+            "Pluto orbits the Sun and is nearly round, but it has not cleared the neighbourhood around its orbit, and it is not a satellite.",
+            "Pluto is a moon of Neptune."
+          ],
+          "answer": 1,
+          "why": "A dwarf planet orbits the Sun, is nearly round, has not cleared its orbital neighbourhood, and is not a satellite. IAU Resolution 6A says Pluto is a dwarf planet and the prototype of a new class of trans-Neptunian objects. NASA says other objects might cross Pluto’s orbit."
+        },
+        {
+          "id": "pluto-4",
+          "prompt": "How many planets does the 2006 IAU definition leave in the Solar System?",
+          "choices": [
+            "Nine, counting Pluto as a planet.",
+            "Eight: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.",
+            "Five, only the worlds people can see without a telescope."
+          ],
+          "answer": 1,
+          "why": "The IAU vote result states that the Solar System consists of eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Pluto remains a dwarf planet, not a deleted object."
+        },
+        {
+          "id": "pluto-5",
+          "prompt": "Which NASA spacecraft was the first to explore Pluto up close?",
+          "choices": [
+            "Voyager 1 in 1977",
+            "New Horizons, which flew by Pluto in 2015",
+            "The Hubble Space Telescope, which landed on Pluto"
+          ],
+          "answer": 1,
+          "why": "NASA says New Horizons was the first spacecraft to explore Pluto up close, flying by in 2015. Hubble is a space telescope. It does not land on Pluto."
+        },
+        {
+          "id": "pluto-6",
+          "prompt": "Where is Pluto located, according to NASA?",
+          "choices": [
+            "In the asteroid belt between Mars and Jupiter.",
+            "In the Kuiper Belt, a distant region beyond Neptune.",
+            "In orbit around Earth, next to the Moon."
+          ],
+          "answer": 1,
+          "why": "NASA places Pluto in the Kuiper Belt, a distant region of the solar system beyond Neptune. Pluto has five known moons. The largest is Charon."
+        }
+      ]
+    },
+    {
+      "id": "meteors",
+      "title": "Meteor Shower Basics",
+      "eyebrow": "Space · Quadrantids, peak night 3–4 January 2027",
+      "summary": "Meteor showers are sky events families can watch from a safe outdoor spot. This quiz covers meteor words, radiants, and the Quadrantids peak night of 3–4 January 2027.",
+      "safety": "Watch with a trusted adult. Dress for winter. Stay away from roads. Look up from a safe, open place. Do not stare at the Sun.",
+      "video_note": "Watch Explorers Legacy Studios videos with a trusted adult. Opening YouTube leaves this site. YouTube has its own privacy practices.",
+      "sources": [
+        "nasa-meteors-meteorites",
+        "nasa-meteor-showers",
+        "nasa-quadrantids",
+        "nasa-space-place-meteor-shower"
+      ],
+      "questions": [
+        {
+          "id": "meteors-1",
+          "prompt": "NASA uses three names for the same kind of space rock, depending on where it is. Which set is correct?",
+          "choices": [
+            "Meteoroid in space, meteor in the atmosphere, meteorite on the ground.",
+            "Meteorite in space, meteoroid on the ground, meteor in a museum only.",
+            "All three words mean a planet."
+          ],
+          "answer": 0,
+          "why": "NASA says meteoroids are still in space, meteors are the bright streaks in Earth’s atmosphere, and meteorites are pieces that reach the ground. “Shooting star” is a nickname for a meteor, not a real star."
+        },
+        {
+          "id": "meteors-2",
+          "prompt": "What is a meteor shower, according to NASA?",
+          "choices": [
+            "Rain that falls only at night.",
+            "A time when Earth meets many meteoroids at once, often as Earth passes through debris left by a comet or, in a few cases, an asteroid.",
+            "A group of planets lining up in a row."
+          ],
+          "answer": 1,
+          "why": "NASA Space Place says that when Earth encounters many meteoroids at once, we call it a meteor shower. NASA Science says showers occur as Earth passes through dusty debris left by a comet and, in a few cases, asteroids."
+        },
+        {
+          "id": "meteors-3",
+          "prompt": "NASA lists the Quadrantids as active from 28 December 2026 to 12 January 2027. What is the peak night?",
+          "choices": [
+            "3–4 January 2027",
+            "12 August 2027",
+            "24 August 2006"
+          ],
+          "answer": 0,
+          "why": "NASA’s Quadrantids page and NASA’s meteor-showers list both give the peak night as 3–4 January 2027. Peak rates and cloud cover still vary, so a family may see more or fewer meteors."
+        },
+        {
+          "id": "meteors-4",
+          "prompt": "Where do Quadrantid meteors appear to come from in the sky?",
+          "choices": [
+            "The radiant is in the modern constellation Boötes. The shower is named for the older constellation Quadrans Muralis.",
+            "The meteors come out of the Moon’s craters.",
+            "The radiant is the planet Pluto."
+          ],
+          "answer": 0,
+          "why": "NASA says the Quadrantid radiant is in Boötes and originally in Quadrans Muralis, now a defunct constellation. The constellation is a sky marker. It is not the source of the rocks. Meteors can appear across the sky, so watchers do not need to stare only at Boötes."
+        },
+        {
+          "id": "meteors-5",
+          "prompt": "Unlike most meteor showers, which parent body does NASA name for the Quadrantids?",
+          "choices": [
+            "Comet Halley",
+            "Asteroid 2003 EH1, possibly a “rock comet”",
+            "The dwarf planet Pluto"
+          ],
+          "answer": 1,
+          "why": "NASA says the Quadrantids originate from asteroid 2003 EH1, an asteroid or possible “rock comet.” Most meteor showers come from comets. NASA also says the Quadrantid peak is short, only a few hours, because Earth crosses a thin stream."
+        },
+        {
+          "id": "meteors-6",
+          "prompt": "NASA Space Place suggests a simple way to watch a meteor shower. Which tip matches that page?",
+          "choices": [
+            "Look only through a telescope at one star.",
+            "Lie down, let your eyes relax, and try not to look at only one spot. Be patient.",
+            "Watch from a moving car on a busy road."
+          ],
+          "answer": 1,
+          "why": "NASA Space Place says to lie down, let the eyes relax, and avoid staring at one spot so movement is easier to notice. Patience matters. A trusted adult still chooses a safe place, warm clothing, and a time that fits the family."
+        }
+      ]
+    }
+  ]
+}
