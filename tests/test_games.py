@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = (
     'index.html', 'about.html', 'learn.html', 'sources.html', 'signals-in-the-sky.html',
     'games.html', 'quiz.html', 'hunt.html',
+    'storm-explorer-privacy.html', 'storm-explorer-disclaimer.html',
     'expeditions/arts.html', 'expeditions/engineering.html', 'expeditions/mathematics.html',
     'expeditions/science.html', 'expeditions/technology.html',
 )
@@ -167,6 +168,8 @@ class GameChecks(unittest.TestCase):
             ROOT / 'assets/games.css',
             ROOT / 'index.html',
             ROOT / 'about.html',
+            ROOT / 'storm-explorer-privacy.html',
+            ROOT / 'storm-explorer-disclaimer.html',
         )
         for path in css_files:
             text = path.read_text(encoding='utf-8')

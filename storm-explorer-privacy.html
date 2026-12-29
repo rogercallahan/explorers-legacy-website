@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Storm Explorer Privacy Policy | Explorers Legacy Studios™</title>
+<meta name="description" content="Privacy Policy for the Storm Explorer Android app from Explorers Legacy Studios.">
+<style>
+
+:root {
+    --deep-space: #0D1B2A;
+    --ocean-blue: #1B4F72;
+    --discovery-teal: #2FB6B0;
+    --explorer-gold: #D4AF37;
+    --maple-ivory: #F4EBD2;
+    --white: #FFFFFF;
+    --nav-height: 92px;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--nav-height) + 24px);
+}
+
+body {
+    min-height: 100vh;
+    background: var(--deep-space);
+    color: var(--maple-ivory);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: var(--nav-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: rgba(13, 27, 42, 0.96);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.compass-mark {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+}
+
+.compass-mark img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    display: block;
+}
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ELS-23 locked wordmark: EXPLORERS LEGACY white, STUDIOS Explorer Gold #D4AF37. */
+.brand-name {
+    color: #FFFFFF;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.brand-subtitle {
+    color: #D4AF37;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--maple-ivory);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--explorer-gold);
+}
+.about-hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 8%;
+    text-align: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(47, 182, 176, 0.10),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #081521,
+            var(--deep-space)
+        );
+}
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.about-eyebrow {
+    color: var(--discovery-teal);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+.about-hero h1 {
+    color: var(--white);
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+}
+.about-hero-lead {
+    max-width: 760px;
+    margin: 0 auto;
+    color: var(--maple-ivory);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+}
+.about-main {
+    width: min(1100px, 84%);
+    margin: 0 auto;
+    padding: 90px 0 110px;
+}
+.about-section {
+    padding: 72px 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+}
+.about-section:last-child {
+    border-bottom: none;
+}
+.section-label {
+    color: var(--discovery-teal);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+.about-section h2 {
+    color: var(--white);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    font-weight: 900;
+    margin-bottom: 26px;
+}
+.about-section p {
+    color: var(--maple-ivory);
+    font-size: 1.08rem;
+    line-height: 1.85;
+    margin-bottom: 22px;
+}
+.mission-statement {
+    margin: 34px 0;
+    padding: 36px;
+    border: 1px solid rgba(47, 182, 176, 0.35);
+    border-radius: 14px;
+    background: rgba(47, 182, 176, 0.07);
+    text-align: center;
+}
+.mission-statement p {
+    margin: 0;
+    color: var(--white);
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.7;
+}
+.statement {
+    margin: 34px 0;
+    padding: 26px 30px;
+    border-left: 4px solid var(--explorer-gold);
+    background: rgba(212, 175, 55, 0.06);
+    color: var(--explorer-gold);
+    font-size: 1.18rem;
+    font-weight: 800;
+    line-height: 1.6;
+}
+.beliefs {
+    margin: 40px 0;
+    padding: 42px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    border-radius: 14px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(212, 175, 55, 0.08),
+            rgba(47, 182, 176, 0.05)
+        );
+    text-align: center;
+}
+.beliefs p {
+    margin-bottom: 12px;
+    color: var(--maple-ivory);
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.beliefs p:last-child {
+    margin-bottom: 0;
+}
+.explorer-first {
+    margin: 38px 0;
+    padding: 42px;
+    border-radius: 16px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(27, 79, 114, 0.32),
+            rgba(13, 27, 42, 0.92)
+        );
+    border: 1px solid rgba(47, 182, 176, 0.30);
+}
+.explorer-first p:last-child {
+    margin-bottom: 0;
+}
+.legacy-highlight {
+    margin: 40px 0;
+    padding: 44px 36px;
+    text-align: center;
+    color: var(--explorer-gold);
+    font-size: 1.25rem;
+    font-weight: 700;
+    border-top: 1px solid rgba(212, 175, 55, 0.30);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.30);
+}
+.closing-message {
+    padding: 90px 0 40px;
+    text-align: center;
+}
+.closing-message h2 {
+    color: var(--explorer-gold);
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 28px;
+}
+.closing-message p {
+    max-width: 800px;
+    margin: 0 auto 22px;
+    color: var(--maple-ivory);
+    font-size: 1.12rem;
+    line-height: 1.85;
+}
+footer {
+    padding: 42px 8%;
+    text-align: center;
+    background: #081521;
+    border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
+.footer-motto {
+    color: var(--explorer-gold);
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+.footer-rocket {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-left: 6px;
+}
+.footer-copy {
+    margin-top: 12px;
+    color: rgba(244, 235, 210, 0.68);
+    font-size: 0.82rem;
+}
+@media (max-width: 760px) {
+    header {
+        padding: 0 5%;
+    }
+
+    .about-hero {
+        min-height: 460px;
+        padding: 80px 7%;
+    }
+
+    .about-main {
+        width: 86%;
+        padding: 60px 0 80px;
+    }
+
+    .about-section {
+        padding: 54px 0;
+    }
+
+    .explorer-first,
+    .beliefs {
+        padding: 30px 24px;
+    }
+
+    .legacy-highlight {
+        padding: 36px 12px;
+    }
+}
+
+/* Keep every navigation destination available at narrow widths. */
+header a:focus-visible { outline: 3px solid var(--explorer-gold); outline-offset: 3px; border-radius: 4px; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 900px) {
+  header { position: relative; height: auto; flex-direction: column; gap: 12px; padding: 14px 5%; }
+  nav { display: flex; width: 100%; flex-wrap: wrap; justify-content: center; gap: 4px; }
+  nav a { justify-content: center; padding: 0 8px; font-size: .8rem; letter-spacing: .08em; }
+  .brand-name { font-size: .9rem; }
+  html { scroll-padding-top: 16px; }
+}
+@media (max-width: 520px) {
+  .brand-name { font-size: .76rem; }
+  .compass-mark, .compass-mark img { width: 44px; height: 44px; }
+}
+
+/* Reveal the keyboard shortcut when focused. */
+.skip-link { position: fixed; top: 12px; left: 12px; z-index: 2000; transform: translateY(calc(-100% - 24px)); clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; padding: 12px 18px; background: #F4EBD2; color: #0D1B2A; font-weight: 700; border: 2px solid #0D1B2A; border-radius: 4px; }
+.skip-link:focus, .skip-link:focus-visible { transform: none; clip-path: none; width: auto; height: auto; overflow: visible; white-space: normal; outline: 3px solid #D4AF37; outline-offset: 3px; }
+#main-content:focus { outline: 3px solid #D4AF37; outline-offset: -3px; }
+footer a:focus-visible { outline: 3px solid #D4AF37; outline-offset: 3px; }
+.footer-legal { margin: 0 0 18px; color: rgba(244, 235, 210, 0.88); font-size: 0.82rem; }
+.footer-legal a { margin: 0 8px; color: var(--discovery-teal); text-decoration: underline; text-underline-offset: 3px; }
+.shop-support {
+    max-width: 860px;
+    margin: 36px auto 0;
+    padding: 36px 28px 32px;
+    text-align: center;
+    border: 1px solid rgba(212, 175, 55, 0.38);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.10), rgba(7, 19, 31, 0.55));
+}
+.shop-support h2 {
+    color: var(--white);
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1.2;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+.shop-support > p {
+    max-width: 38rem;
+    margin: 0 auto;
+    color: rgba(244, 235, 210, 0.88);
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+.shop-support-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px 28px;
+    margin-top: 26px;
+}
+.shop-support-choice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: min(100%, 340px);
+}
+.shop-support .button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    line-height: 1.3;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: normal;
+}
+.shop-support .button-primary {
+    background: var(--explorer-gold);
+    color: var(--deep-space);
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.24);
+}
+.shop-support .button-secondary {
+    border: 1px solid rgba(47, 182, 176, 0.75);
+    color: var(--discovery-teal);
+    background: rgba(5, 18, 29, 0.52);
+}
+.shop-support .button:focus-visible {
+    outline: 3px solid #D4AF37;
+    outline-offset: 3px;
+}
+.shop-support-choice p {
+    margin: 0;
+    color: rgba(244, 235, 210, 0.88);
+    font-size: 0.92rem;
+    line-height: 1.45;
+}
+.footer-support {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px 48px;
+    margin: 8px auto 20px;
+    max-width: 760px;
+}
+.footer-support a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    max-width: 22rem;
+    min-height: 44px;
+    padding: 6px 8px;
+    color: var(--explorer-gold);
+    text-decoration: none;
+}
+.footer-support-label {
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.footer-support-detail {
+    color: rgba(244, 235, 210, 0.88);
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.4;
+    text-transform: none;
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+@media (max-width: 520px) {
+    .shop-support { padding: 28px 18px 24px; }
+    .shop-support-actions { flex-direction: column; align-items: stretch; }
+    .shop-support-choice, .footer-support a { width: 100%; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+
+.legal-hero {
+    padding: 72px 8% 36px;
+    text-align: center;
+    background:
+        radial-gradient(circle at center, rgba(47, 182, 176, 0.10), transparent 55%),
+        linear-gradient(180deg, #081521, var(--deep-space));
+}
+.legal-hero .about-eyebrow { margin-bottom: 14px; }
+.legal-hero h1 {
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    max-width: 18em;
+    margin: 0 auto;
+}
+.legal-main {
+    width: min(860px, 88%);
+    margin: 0 auto;
+    padding: 28px 0 90px;
+}
+.legal-related {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin: 0 0 28px;
+    padding: 16px 18px;
+    border: 1px solid rgba(47, 182, 176, 0.35);
+    border-radius: 12px;
+    background: rgba(47, 182, 176, 0.07);
+}
+.legal-related a,
+.legal-toc a,
+.legal-body a,
+.footer-legal a {
+    color: var(--discovery-teal);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.legal-related a:focus-visible,
+.legal-toc a:focus-visible,
+.legal-body a:focus-visible,
+.footer-legal a:focus-visible {
+    outline: 3px solid var(--explorer-gold);
+    outline-offset: 3px;
+}
+.legal-toc {
+    display: block;
+    margin: 0 0 36px;
+    padding: 22px 24px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    border-radius: 14px;
+    background: rgba(212, 175, 55, 0.06);
+}
+.legal-toc h2 {
+    color: var(--white);
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+}
+.legal-toc ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+.legal-toc li { margin: 2px 0; }
+.legal-toc a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--discovery-teal);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+}
+.legal-body h2 {
+    color: var(--white);
+    font-size: clamp(1.45rem, 3vw, 2rem);
+    line-height: 1.25;
+    font-weight: 900;
+    margin: 42px 0 16px;
+    scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+.legal-body h3 {
+    color: var(--explorer-gold);
+    font-size: 1.15rem;
+    margin: 28px 0 12px;
+    scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+.legal-body p,
+.legal-body li {
+    color: var(--maple-ivory);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+.legal-body p { margin-bottom: 16px; }
+.legal-body ul { margin: 0 0 18px 1.2rem; }
+.legal-body li { margin: 8px 0; }
+.legal-body li ul { margin-top: 8px; }
+.legal-body code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.92em;
+    color: var(--white);
+    background: rgba(27, 79, 114, 0.45);
+    padding: 0.08em 0.35em;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+}
+.legal-body hr {
+    border: 0;
+    border-top: 1px solid rgba(212, 175, 55, 0.28);
+    margin: 28px 0;
+}
+.legal-body :target {
+    outline: 2px solid var(--explorer-gold);
+    outline-offset: 6px;
+    border-radius: 4px;
+}
+.footer-legal {
+    margin: 0 0 18px;
+    color: rgba(244, 235, 210, 0.88);
+    font-size: 0.82rem;
+}
+.footer-legal a { margin: 0 8px; }
+@media (max-width: 760px) {
+    .legal-hero { padding: 48px 7% 24px; }
+    .legal-main { width: 90%; padding: 18px 0 70px; }
+    .legal-toc { padding: 18px 16px; }
+}
+
+</style>
+<link rel="stylesheet" href="assets/social-footer.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+<header>
+<a
+    class="brand"
+    href="index.html"
+    aria-label="Explorers Legacy Studios Home"
+>
+<div class="compass-mark">
+    <img
+        src="assets/images/explorer_compass_circle.png"
+        alt="Explorer's Compass"
+    >
+</div>
+<div class="brand-copy">
+    <span class="brand-name">
+        Explorers Legacy
+    </span>
+
+    <span class="brand-subtitle">
+        Studios
+    </span>
+</div>
+</a>
+<nav aria-label="Main navigation">
+<a href="index.html#home">Home</a>
+<a href="games.html">Games</a>
+<a href="index.html#learn">Learn</a>
+<a href="about.html">About</a>
+<a href="index.html#contact">Contact</a>
+</nav>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="legal-hero">
+    <div class="about-eyebrow">Storm Explorer</div>
+    <h1 id="privacy-policy-storm-explorer">Privacy Policy — Storm Explorer</h1>
+</section>
+<div class="legal-main">
+<p class="legal-related"><a href="storm-explorer-disclaimer.html">Weather Information Disclaimer</a></p>
+<nav class="legal-toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul>
+        <li><a href="#section-1">1. The short version</a></li>
+        <li><a href="#section-2">2. Information the App uses</a></li>
+        <li><a href="#section-3">3. Why this information is used</a></li>
+        <li><a href="#section-4">4. When information is shared</a></li>
+        <li><a href="#section-5">5. Permissions you control</a></li>
+        <li><a href="#section-6">6. How long information is kept</a></li>
+        <li><a href="#section-7">7. Security</a></li>
+        <li><a href="#section-8">8. Your choices and requests</a></li>
+        <li><a href="#section-9">9. Children</a></li>
+        <li><a href="#section-10">10. Where information is processed</a></li>
+        <li><a href="#section-11">11. Changes to this policy</a></li>
+        <li><a href="#section-12">12. Contact us</a></li>
+    </ul>
+</nav>
+<article class="legal-body">
+<p><strong>App:</strong> Storm Explorer by Explorers Legacy (the “App”)<br>
+<strong>Publisher:</strong> Explorers Legacy Studios LLC (“we,” “us,” or “our”)<br>
+<strong>Contact:</strong> <a href="mailto:privacy@explorerslegacystudios.com">privacy@explorerslegacystudios.com</a><br>
+<strong>Effective date:</strong> December 30, 2026<br>
+<strong>Last updated:</strong> December 30, 2026<br>
+<strong>Public policy URL:</strong> <a href="storm-explorer-privacy.html">https://explorerslegacystudios.com/storm-explorer-privacy.html</a></p>
+<p>This policy explains what information Storm Explorer uses, why it is used, who receives it, and the choices you have. We wrote it in plain language. If something here is unclear, email us.</p>
+<p>Storm Explorer is a weather app for Android. It has no ads. It does not ask you to create an account or sign in. A later family app featuring Atlas and Rove is planned; that family app will have its own privacy policy before it is published.</p>
+<h2 id="section-1">1. The short version</h2>
+<ul><li>The App can use your device location if you allow it, so it can show local radar, forecasts, and alerts. If you do not allow location, it can still show weather for Forsyth, Missouri, or for a place you save.</li><li>We do not operate a user account, and we do not ask for your email address or a password inside the App.</li><li>If you subscribe, Google Play Billing handles the payment. We receive subscription status from Google Play. We do not receive your full payment-card number.</li><li>Alerts are checked by the App itself and shown as notifications on your phone. The App does not use Firebase Cloud Messaging or another remote push service.</li><li>We do not use a crash-reporting or analytics SDK.</li><li>We do not sell your personal information.</li><li>We do not show ads, and we do not use your data for advertising.</li><li>Weather, radar, map, and lightning providers receive the coordinates or map area needed to return that information.</li><li>You can clear the App’s data by deleting saved places in the App, clearing the App’s storage, or uninstalling it.</li></ul>
+<h2 id="section-2">2. Information the App uses</h2>
+<p>The App uses the information below only when the related feature is used or you give the related permission.</p>
+<h3 id="location">Location</h3>
+<ul><li>The App asks for <strong>approximate location</strong> and <strong>precise location</strong>. If you allow location, the App reads a location from your phone while you are using it, and uses that point for the local forecast, radar view, and alerts.</li><li>Location is optional. If location is off, blocked, or unavailable, the App uses Forsyth, Missouri, and says so. You can also keep using a place you saved.</li><li>The App does <strong>not</strong> ask for Android’s background-location permission, and it does not follow your phone with a continuous location track.</li><li>Two features can still use a location while the App is not on screen:<ul><li>Weather-alert checks use the last place the App saved on the phone. Those checks do not take a new GPS reading.</li><li>If a home-screen widget is set to follow the phone, and location permission is still granted, the widget refresh can read Android’s last known location and request weather for that point. If you picked a place by hand, the widget stays on that place.</li></ul></li><li><strong>Places you save</strong> stay on the phone: a name and coordinates. Free membership keeps one saved place. Paid memberships allow more.</li></ul>
+<p>We do not keep a location history on a server we operate. The App does not send your location to Explorers Legacy Studios.</p>
+<h3 id="no-account">No account</h3>
+<p>Storm Explorer has no sign-in, no password, and no account profile. A paid subscription is tied to the Google account on the phone through Google Play, not to an account inside the App. Restore Purchases asks Google Play for purchases already made with that Google account.</p>
+<h3 id="purchases">Purchases</h3>
+<p>If you subscribe, <strong>Google Play Billing</strong> processes the payment. The App learns which plan is active so it can unlock the matching features. It stores the membership level on the phone. Google Play keeps the purchase record. We do <strong>not</strong> receive your full payment-card number.</p>
+<p>The App offers these Google Play subscriptions:</p>
+<ul><li><code>storm_standard</code>, with base plans <code>standard-monthly</code> and <code>standard-annual</code></li><li><code>storm_premium</code>, with base plans <code>premium-monthly</code> and <code>premium-annual</code></li></ul>
+<h3 id="notifications">Notifications</h3>
+<p>The App can show weather alerts and an ongoing weather notice on your phone. It checks the National Weather Service from the phone, including on a schedule while the App is closed. It does not collect a Firebase Cloud Messaging token or another push-service token, because it does not use a remote push service.</p>
+<p>You can turn notifications off in the App and in Android settings.</p>
+<h3 id="diagnostics">Diagnostics</h3>
+<p>The App does not include a crash-reporting or analytics SDK. We do not currently collect crash logs, advertising identifiers, or usage analytics from the App.</p>
+<p>The Data tab can show feed status on the phone so you can see whether a weather source loaded. That screen is for using the App. It is not sent to us.</p>
+<h3 id="information-we-do-not-collect">Information we do not collect</h3>
+<ul><li>We do not collect your contacts, photos, microphone, or SMS content.</li><li>We do not run advertising trackers or use your advertising ID for ads.</li><li>We do not sell your personal information.</li><li>Webcam providers are not contacted. The Premium webcam item is listed, and this build says no webcam feeds are configured.</li></ul>
+<h2 id="section-3">3. Why this information is used</h2>
+<p>The App uses location, saved places, and subscription status to:</p>
+<ul><li>Provide radar, forecasts, maps, widgets, and weather alerts for your location or a saved place</li><li>Show notifications you have turned on, including severe-weather alerts</li><li>Confirm subscription status and provide paid features</li><li>Respond to your support or privacy requests</li></ul>
+<p>We do not use your information to build advertising profiles or to show third-party ads.</p>
+<h2 id="section-4">4. When information is shared</h2>
+<p>We share information only as described here. “Shared” here means a service receives a request from the App so it can return weather, radar, maps, lightning, or purchase status. We do not sell that information.</p>
+<h3 id="weather-radar-map-and-lightning-services">Weather, radar, map, and lightning services</h3>
+<p>To show a forecast, alert, radar image, map, or lightning strike, the App sends coordinates, a map area, a tile request, or a station request to the services below. Those services also receive ordinary connection details, such as IP address, because the phone contacts them directly. We do not control how long each service keeps its own server logs.</p>
+<ul><li><strong>National Weather Service</strong>, <code>api.weather.gov</code>: forecast points, observations, hourly and daily forecasts, grid precipitation, winter grids, alerts, and alert zones. Requests identify the App as <code>StormExplorer (info@explorerslegacystudios.com)</code>.</li><li><strong>NOAA NOMADS</strong>, <code>nomads.ncep.noaa.gov</code>: GFS wind, precipitation, and later-day temperature for the map area.</li><li><strong>Iowa Environmental Mesonet</strong>, <code>mesonet.agron.iastate.edu</code>: U.S. radar mosaic tiles, NEXRAD site lists and archive tiles, and HRRR Futurecast tiles. Tile requests identify the map tile and time, not your GPS point, unless a feature asks for a site near the view.</li><li><strong>NOAA map services</strong>, <code>mapservices.weather.noaa.gov</code>: tropical layers, fronts, fire-weather outlines, and precipitation hazards.</li><li><strong>Storm Prediction Center</strong>, <code>www.spc.noaa.gov</code>: convective outlooks, fire-weather text, and mesoscale discussions.</li><li><strong>Weather Prediction Center</strong>, <code>www.wpc.ncep.noaa.gov</code>: winter probabilities and forecast discussions. A winter point request includes coordinates.</li><li><strong>National Hurricane Center</strong>, <code>www.nhc.noaa.gov</code>: current tropical storms.</li><li><strong>NOHRSC</strong>, <code>www.nohrsc.noaa.gov</code>: snowfall analysis files.</li><li><strong>Regional climate centers</strong>, <code>data.rcc-acis.org</code>: nearby climate stations and history. The station search uses a box around the place.</li><li><strong>GDACS</strong>, <code>www.gdacs.org</code>: tropical cyclone lists and tracks outside the National Hurricane Center basins.</li><li><strong>USGS National Map</strong>, <code>basemap.nationalmap.gov</code>: imagery, hydrography, topo, and shaded relief tiles.</li><li><strong>NASA GIBS</strong>, <code>gibs.earthdata.nasa.gov</code>: Blue Marble tiles.</li><li><strong>Esri</strong>, <code>server.arcgisonline.com</code>: dark gray base and reference tiles.</li><li><strong>GOES lightning</strong>, <code>atmostorm.com</code>: recent lightning flashes for the map area. This is the default lightning feed.</li><li><strong>Xweather</strong>, <code>data.api.xweather.com</code>: optional lightning. The Data tab can switch the lightning source. That request sends the map-center coordinates, and it runs only if Xweather credentials were included in that build.</li></ul>
+<p>The App does not use Open-Meteo, Mapbox, RainViewer, CARTO, or OpenStreetMap tile servers.</p>
+<h3 id="google-play">Google Play</h3>
+<p><strong>Google Play Billing</strong> processes purchases and tells the App whether a subscription is active. Google’s handling of payment information is described in the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service<span class="visually-hidden"> (opens in a new tab)</span></a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy<span class="visually-hidden"> (opens in a new tab)</span></a>. The App can open Google Play’s subscription page and the studio website.</p>
+<h3 id="no-account-host-no-push-host-no-crash-host">No account host, no push host, no crash host</h3>
+<p>We do not run an account server, a push server, or a crash-reporting service for this App.</p>
+<h3 id="legal-and-safety-reasons">Legal and safety reasons</h3>
+<p>We may disclose information if we believe in good faith that we must do so to comply with law, a valid legal request, or to protect the rights, safety, or property of you, us, or others.</p>
+<h3 id="business-transfer">Business transfer</h3>
+<p>If we sell, merge, or reorganize the business, information we hold may be transferred as part of that transaction, with notice if required by law, and still protected by a privacy policy at least as protective as this one unless you are told otherwise and given a choice required by law.</p>
+<h3 id="no-sale-no-ads">No sale, no ads</h3>
+<p>We do not sell your personal information. We do not share it for cross-context behavioral advertising. The App does not include a third-party ad network.</p>
+<h2 id="section-5">5. Permissions you control</h2>
+<p>You can:</p>
+<ul><li>Allow or deny <strong>approximate</strong> or <strong>precise location</strong> in Android settings</li><li>Turn <strong>notifications</strong> on or off in the App and in Android settings</li><li>Edit or delete <strong>saved places</strong> in the App</li><li>Cancel or manage a subscription in Google Play</li></ul>
+<p>The App does not ask for background location. If you deny location, local GPS features will not use your phone’s position, and the App can still show Forsyth, Missouri, or a saved place.</p>
+<h2 id="section-6">6. How long information is kept</h2>
+<p>We keep information only as long as needed for the purposes above, unless a longer period is required by law.</p>
+<ul><li><strong>Location used for the current forecast or map</strong> is used for that request. The App also saves the current place on the phone so alerts and widgets can keep working. That saved place stays until the App replaces it, you clear the App’s storage, or you uninstall the App.</li><li><strong>Saved places, alert settings, seen alerts, widget readings, and the membership level</strong> stay on the phone until you delete them, clear the App’s storage, or uninstall the App.</li><li><strong>Purchase records</strong> are kept by Google Play under Google’s rules. The App keeps only the resulting membership level on the phone.</li><li><strong>Support and privacy emails</strong> are kept as long as needed to answer you and for a reasonable follow-up period.</li></ul>
+<p>We do not operate a server that stores your location, saved places, or alert history. Each weather, map, or lightning service may keep its own request logs under its own policy. We have not set a retention period for those third-party logs.</p>
+<p>When we no longer need an email you sent us, we delete it or irreversibly de-identify it.</p>
+<h2 id="section-7">7. Security</h2>
+<p>The App’s weather, radar, map, and lightning requests observed in this build use HTTPS. Saved places and settings stay in the App’s storage on the phone. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+<h2 id="section-8">8. Your choices and requests</h2>
+<p>Depending on where you live, you may have the right to access, correct, delete, or export personal information, or to object to or limit certain processing. To make a request, email <a href="mailto:privacy@explorerslegacystudios.com">privacy@explorerslegacystudios.com</a>. We may need to verify the request before we fulfill it.</p>
+<p>Storm Explorer has no user account, so there is no account to delete and no account-deletion page. You can:</p>
+<ul><li>Delete saved places in the App</li><li>Clear the App’s storage in Android settings, or uninstall the App</li><li>Cancel a subscription in Google Play</li><li>Email <a href="mailto:privacy@explorerslegacystudios.com">privacy@explorerslegacystudios.com</a> about a privacy request</li></ul>
+<p>Uninstalling the App removes the data this installation stored on that phone. It does not cancel a Google Play subscription. Cancel the subscription in Google Play if you want billing to stop.</p>
+<p>If you are in the EEA, UK, or a similar jurisdiction, you may also have the right to lodge a complaint with your local data-protection authority. We have not named a separate EU or UK representative for this App.</p>
+<h2 id="section-9">9. Children</h2>
+<p>Storm Explorer is <strong>not directed to children under 13</strong>, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, contact us and we will delete it.</p>
+<p>The planned family app with Atlas and Rove is a separate product. Before that app is published, it will have its own privacy policy that addresses children’s privacy, including the Children’s Online Privacy Protection Act (COPPA) as applicable. This policy does not cover that family app.</p>
+<h2 id="section-10">10. Where information is processed</h2>
+<p>Explorers Legacy Studios LLC is based in Forsyth, Missouri, United States. The App contacts weather, map, lightning, and Google Play services directly from the phone. Those services may process requests in the United States or in other countries where they operate. Those countries may have different data-protection laws than your own.</p>
+<h2 id="section-11">11. Changes to this policy</h2>
+<p>We may update this policy from time to time. If we make a material change, we will post the updated policy in the App and at the public URL above, and update the “Last updated” date. If the change requires it, we will also ask for your consent or give you additional notice.</p>
+<h2 id="section-12">12. Contact us</h2>
+<p>Privacy questions and requests about this policy:</p>
+<p><strong>Explorers Legacy Studios LLC</strong><br>
+Forsyth, Missouri<br>
+Email: <strong><a href="mailto:privacy@explorerslegacystudios.com">privacy@explorerslegacystudios.com</a></strong><br>
+App support: <strong><a href="mailto:storm@explorerslegacystudios.com">storm@explorerslegacystudios.com</a></strong><br>
+Mailing address: <strong>PO Box 489, Forsyth, MO 65653</strong></p>
+<p>If this email changes, we will update it here and in the App.</p>
+</article>
+<p class="legal-related"><a href="storm-explorer-disclaimer.html">Weather Information Disclaimer</a></p>
+</div>
+</main>
+
+<footer>
+<p class="footer-legal"><a href="storm-explorer-privacy.html">Storm Explorer Privacy</a> · <a href="storm-explorer-disclaimer.html">Disclaimer</a></p>
+<p style="margin-bottom:18px"><a href="sources.html" style="text-decoration:underline">Sources &amp; Works Cited</a></p>
+    <nav class="footer-support" aria-label="Shop and support">
+        <a href="https://explorerslegacy.etsy.com" target="_blank" rel="noopener noreferrer">
+            <span class="footer-support-label">Etsy Shop</span>
+            <span class="footer-support-detail">STEAM printable packs &amp; Explorer Journals</span>
+            <span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a href="https://buymeacoffee.com/explorerslegacy" target="_blank" rel="noopener noreferrer">
+            <span class="footer-support-label">Buy Me a Coffee</span>
+            <span class="footer-support-detail">Support the next adventure</span>
+            <span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+    </nav>
+    <div class="footer-motto">
+        Onward to Discovery.
+        <img
+            src="assets/images/eli_rocket.png"
+            alt="Explorers Legacy rocket"
+            class="footer-rocket"
+        >
+    </div>
+
+    <div class="footer-copy">
+        © 2026 Explorers Legacy Studios LLC. All rights reserved.
+    </div>
+<nav class="social-links" aria-label="Explorers Legacy Studios social, shop, and email links">
+  <p class="social-links-label">Explorers Legacy Studios</p>
+  <ul>
+    <li>
+      <a href="https://www.youtube.com/@ExplorersLegacyStudios" target="_blank" rel="noopener noreferrer" aria-label="YouTube, @ExplorersLegacyStudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="12" rx="3"></rect><path d="M11 9.5v5l4.5-2.5z" fill="#d4af37" stroke="none"></path></svg>
+        <span class="social-handle">@ExplorersLegacyStudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.tiktok.com/@explorerslegacystudios" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @explorerslegacystudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4v9.2a3.7 3.7 0 1 1-2.6-3.54"></path><path d="M14 7.2c1.1 1.5 2.6 2.4 4.4 2.6"></path></svg>
+        <span class="social-handle">@explorerslegacystudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/explorerslegacystudios" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @explorerslegacystudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="3.4"></circle><circle cx="16.6" cy="7.4" r="0.8" fill="#d4af37" stroke="none"></circle></svg>
+        <span class="social-handle">@explorerslegacystudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/ExplorersLegacyStudios" target="_blank" rel="noopener noreferrer" aria-label="Facebook, ExplorersLegacyStudios, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6L16 12h-3V10c0-.6.4-1 1-1z"></path></svg>
+        <span class="social-handle">ExplorersLegacyStudios</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://x.com/ExplorersLegacy" target="_blank" rel="noopener noreferrer" aria-label="X, @ExplorersLegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"></path></svg>
+        <span class="social-handle">@ExplorersLegacy</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://explorerslegacy.etsy.com" target="_blank" rel="noopener noreferrer" aria-label="Etsy shop, explorerslegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l-1 11H7L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+        <span class="social-handle">Etsy shop</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://buymeacoffee.com/explorerslegacy" target="_blank" rel="noopener noreferrer" aria-label="Buy Me a Coffee, explorerslegacy, opens in a new tab">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9z"></path><path d="M16 10h2.2A2.8 2.8 0 0 1 21 12.8 2.8 2.8 0 0 1 18.2 15.6H16"></path><path d="M8 5c.4.8.4 1.4 0 2M12 5c.4.8.4 1.4 0 2"></path></svg>
+        <span class="social-handle">Buy Me a Coffee</span>
+      </a>
+    </li>
+    <li>
+      <a href="mailto:info@explorerslegacystudios.com" aria-label="Email info@explorerslegacystudios.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="2"></rect><path d="M4 8l8 6 8-6"></path></svg>
+        <span class="social-handle">info@explorerslegacystudios.com</span>
+      </a>
+    </li>
+  </ul>
+  <p class="social-website-bar"><a href="https://explorerslegacystudios.com">explorerslegacystudios.com</a></p>
+  <!-- Get it on Google Play badge for the Storm Explorer app. Not live yet; leave hidden.
+  <p class="google-play-slot">
+    <a href="https://play.google.com/store/apps/details?id=com.explorerslegacystudios.stormexplorer" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play, Storm Explorer, opens in a new tab">Get it on Google Play</a>
+  </p>
+  -->
+</nav>
+</footer>
+
+</body>
+</html>

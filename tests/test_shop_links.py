@@ -10,6 +10,8 @@ PAGES = (
     'learn.html',
     'sources.html',
     'signals-in-the-sky.html',
+    'storm-explorer-privacy.html',
+    'storm-explorer-disclaimer.html',
     'expeditions/arts.html',
     'expeditions/engineering.html',
     'expeditions/mathematics.html',

@@ -67,6 +67,12 @@
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.02em;
+  text-transform: none;
+}
+.social-links a,
+.social-website-bar a {
+  text-transform: none;
+  letter-spacing: 0.02em;
 }
 .social-website-bar {
   display: block;

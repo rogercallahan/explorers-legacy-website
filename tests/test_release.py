@@ -57,6 +57,8 @@ class ReleaseChecks(unittest.TestCase):
         files = (
             SITE / 'index.html',
             SITE / 'about.html',
+            SITE / 'storm-explorer-privacy.html',
+            SITE / 'storm-explorer-disclaimer.html',
             SITE / 'assets/learn.css',
             SITE / 'assets/expeditions.css',
         )

@@ -1090,6 +1090,8 @@ html { scroll-padding-top: calc(var(--nav-height) + 24px); }
 #main-content:focus { outline: 3px solid #D4AF37; outline-offset: -3px; }
 .button:focus-visible, footer a:focus-visible { outline: 3px solid #D4AF37; outline-offset: 3px; }
 footer a { text-decoration: underline; text-underline-offset: 3px; }
+.footer-legal { margin: 0 0 18px; color: rgba(244, 235, 210, 0.88); font-size: 0.82rem; }
+.footer-legal a { margin: 0 8px; color: var(--discovery-teal); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
@@ -1533,6 +1535,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
        ======================================================= -->
 
   <footer id="contact">
+    <p class="footer-legal"><a href="storm-explorer-privacy.html">Storm Explorer Privacy</a> · <a href="storm-explorer-disclaimer.html">Disclaimer</a></p>
     <p>
   <a href="mailto:info@explorerslegacystudios.com">
     info@explorerslegacystudios.com
