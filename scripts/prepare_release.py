@@ -3,7 +3,7 @@ import argparse, hashlib, json, os, pathlib, re, shutil, subprocess
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 
-PAGES = ('index.html', 'about.html', 'learn.html', 'sources.html', 'signals-in-the-sky.html')
+PAGES = ('index.html', 'about.html', 'learn.html', 'sources.html', 'signals-in-the-sky.html', 'storm-explorer-privacy.html', 'storm-explorer-disclaimer.html')
 # Search Console HTML verification must be copied into the staged site root.
 # The Pages workflow publishes only this staged payload, not the repository root.
 SITE_ROOT_FILES = ('googlecffd600369485680.html',)
