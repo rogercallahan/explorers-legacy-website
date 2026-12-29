@@ -161,6 +161,23 @@ class GameChecks(unittest.TestCase):
             self.assertIn('class="brand-name"', text)
             self.assertIn('© 2026 Explorers Legacy Studios LLC', text)
 
+    def test_skip_link_is_single_and_hidden_until_focus(self):
+        css_files = (
+            ROOT / 'assets/learn.css',
+            ROOT / 'assets/games.css',
+            ROOT / 'index.html',
+            ROOT / 'about.html',
+        )
+        for path in css_files:
+            text = path.read_text(encoding='utf-8')
+            self.assertIn('.skip-link', text, path.name)
+            self.assertIn('clip-path: inset(50%)', text.replace('clip-path:inset(50%)', 'clip-path: inset(50%)'), path.name)
+            self.assertIn('.skip-link:focus', text, path.name)
+        for name in PUBLIC:
+            text = (ROOT / name).read_text(encoding='utf-8')
+            self.assertEqual(text.count('class="skip-link"'), 1, name)
+            self.assertEqual(text.count('Skip to content'), 1, name)
+
 
 if __name__ == '__main__':
     unittest.main()

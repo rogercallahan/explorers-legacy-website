@@ -27,6 +27,10 @@ The Can You Lick It? quiz never asks anyone to lick, taste, or handle a chemical
 
 The reader is addressed as Explorer. Calls to action speak to families and caregivers. Copy does not say the learning or the adventure is complete, finished, or over. There is no child name field, no login, no ad, and no tracker. Quiz scores are not described as mastery. The games have not been field-tested with children. The locked wordmark stays white and Explorer Gold. The © 2026 footer line stays. `.els-release-readiness.json` was not changed.
 
+## Skip link
+
+Each public page has one skip link. It stays clipped and off-screen until keyboard focus, then appears at the top of the page. A full-page screenshot can paint a `position: fixed` control in the middle of a long page; the live layout keeps the unfocused skip link above the viewport.
+
 ## Tests
 
 `python3 -m unittest discover -s tests -v` is the required check for this change.

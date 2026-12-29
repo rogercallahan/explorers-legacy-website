@@ -117,8 +117,6 @@
         $('#quiz-feedback').hidden = true;
         $('#quiz-feedback').textContent = '';
         $('#quiz-next').hidden = true;
-        var first = form.querySelector('input');
-        if (first) first.focus();
       }
 
       function showResults() {
