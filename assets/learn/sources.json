@@ -1,5 +1,35 @@
 [
   {
+    "id": "nasa-artemis-iii-short-stack-arrives",
+    "author": "Aguiar, Laura",
+    "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+    "site": "NASA Missions Blog",
+    "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+    "date": "28 Dec. 2026",
+    "supports": "NASA missions blog post by Laura Aguiar, 28 Dec. 2026. Artemis III SLS short stack, core stage and solid rocket boosters without the upper stage, arrived at Launch Pad 39B at about 4 p.m. EST on Monday, Dec. 28, 2026, after a 10-hour journey from the Vehicle Assembly Building. Crawler-transporter 2 began the 4-mile trek shortly after 6 a.m., at a maximum speed of .82 mph, carrying the 212-foot-tall stage. Tanking test to verify redesigned liquid hydrogen umbilical quick-disconnect interfaces after Artemis I and II leaks. Launch team will practice countdown procedures for loading propellant in the coming days. No new image was added to the Learn page.",
+    "anchor": "artemis-stack-hello"
+  },
+  {
+    "id": "nasa-artemis-iii-short-stack-rolls",
+    "author": "Aguiar, Laura",
+    "title": "Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
+    "site": "NASA Missions Blog",
+    "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+    "date": "28 Dec. 2026",
+    "supports": "NASA missions blog post by Laura Aguiar, 28 Dec. 2026, 7:38 a.m. Short stack began rolling shortly after 6 a.m. EST without the upper stage or the Orion spacecraft. Crawler-transporter 2 carries the 3.4-million-pound rocket stacked on the mobile launcher approximately 4 miles. Trek expected to take up to 12 hours. No new image was added to the Learn page.",
+    "anchor": "artemis-stack-roll"
+  },
+  {
+    "id": "nasa-artemis-iii-short-stack-coverage",
+    "author": "Dooren, Jennifer M.",
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "site": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "date": "22 Dec. 2026",
+    "supports": "NASA news release by Jennifer M. Dooren, 22 Dec. 2026. Coverage plan published before the rollout. Tanking-test coverage listed for Wednesday, Jan. 6, 7 a.m., and a news conference for Thursday, Jan. 7, 1 p.m. Times subject to change. The December 28 arrival post does not restate those dates. No new image was added to the Learn page.",
+    "anchor": "artemis-stack-plan"
+  },
+  {
     "id": "nasa-iss-thermal-spacewalk",
     "author": "Garcia, Mark A.",
     "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
