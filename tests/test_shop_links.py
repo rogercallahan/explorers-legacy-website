@@ -17,6 +17,9 @@ PAGES = (
     'expeditions/mathematics.html',
     'expeditions/science.html',
     'expeditions/technology.html',
+    'games.html',
+    'quiz.html',
+    'hunt.html',
 )
 ETSY = 'https://explorerslegacy.etsy.com'
 COFFEE = 'https://buymeacoffee.com/explorerslegacy'

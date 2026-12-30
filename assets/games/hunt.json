@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "quill-journal",
+  "title": "The Case of Professor Quill's Lost Journal",
+  "owner": "Explorers Legacy Studios LLC",
+  "reviewed": "29 Dec. 2026",
+  "storage_key": "els-quill-hunt",
+  "clues": [
+    {
+      "id": "clue-cipher",
+      "step": 1,
+      "steam": "Technology",
+      "page": "index.html",
+      "anchor": "quill-clue-cipher",
+      "title": "The shifted letters",
+      "prompt": "Professor Quill hid a note on the home page. Each letter was moved forward by 3 in the alphabet. Decode FXULRVLWB. Type the real word.",
+      "answers": ["curiosity"],
+      "hint": "A becomes D, B becomes E, and so on. Move each cipher letter back by 3.",
+      "next": "learn.html#quill-clue-orion"
+    },
+    {
+      "id": "clue-orion",
+      "step": 2,
+      "steam": "Science",
+      "page": "learn.html",
+      "anchor": "quill-clue-orion",
+      "title": "The hunter's belt",
+      "prompt": "On the Learn page, find the sky notes. Three stars in a row mark a hunter's belt. Name that constellation.",
+      "answers": ["orion", "orion the hunter"],
+      "hint": "The Learn article “The sky is a viewpoint” talks about star patterns. The belt belongs to Orion.",
+      "next": "about.html#quill-clue-math"
+    },
+    {
+      "id": "clue-math",
+      "step": 3,
+      "steam": "Mathematics",
+      "page": "about.html",
+      "anchor": "quill-clue-math",
+      "title": "Eight worlds and five letters",
+      "prompt": "The 2006 planet definition leaves eight planets. The studio guide Atlas has five letters. Add those two numbers.",
+      "answers": ["13", "thirteen"],
+      "hint": "Eight plus five.",
+      "next": "signals-in-the-sky.html#quill-clue-compass"
+    },
+    {
+      "id": "clue-compass",
+      "step": 4,
+      "steam": "Engineering",
+      "page": "signals-in-the-sky.html",
+      "anchor": "quill-clue-compass",
+      "title": "A quarter turn",
+      "prompt": "A compass bearing of 0 degrees points north. Face north, then turn a quarter turn to the right. Which direction are you facing? You may type the name or 90.",
+      "answers": ["east", "90", "90 degrees"],
+      "hint": "North, then right: east. A quarter turn is 90 degrees.",
+      "next": "sources.html#quill-clue-source"
+    },
+    {
+      "id": "clue-source",
+      "step": 5,
+      "steam": "Arts",
+      "page": "sources.html",
+      "anchor": "quill-clue-source",
+      "title": "The credited source",
+      "prompt": "On Sources and Works Cited, find the entry titled “What Are Constellations?” Which NASA site published it? Type the site name.",
+      "answers": ["nasa space place", "space place", "nasa space place kids"],
+      "hint": "The citation line names the site after the article title.",
+      "next": "hunt.html#quill-clue-cache"
+    },
+    {
+      "id": "clue-cache",
+      "step": 6,
+      "steam": "STEAM",
+      "page": "hunt.html",
+      "anchor": "quill-clue-cache",
+      "title": "The journal cache",
+      "prompt": "Add the math answer, 13, to the compass bearing, 90. Type the number that opens the journal cache.",
+      "answers": ["103"],
+      "hint": "13 + 90 = 103.",
+      "next": "hunt.html#quill-cache"
+    }
+  ]
+}

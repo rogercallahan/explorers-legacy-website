@@ -45,13 +45,16 @@ def header(title):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{ESC(title)} | Explorers Legacy Studios™</title><link rel="stylesheet" href="../assets/learn.css"><link rel="stylesheet" href="../assets/expeditions.css">
+<link rel="stylesheet" href="../assets/social-footer.css">
 </head><body><a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Explorers Legacy Studios Home"><span class="compass-mark"><img src="../assets/images/explorer_compass_circle.png" alt="" width="54" height="54"></span><span class="brand-copy"><span class="brand-name">EXPLORERS LEGACY</span><span class="brand-subtitle">STUDIOS</span></span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../learn.html">Learn</a><a href="../about.html">About</a></nav></header>
+<header class="site-header"><a class="brand" href="../index.html" aria-label="Explorers Legacy Studios Home"><span class="compass-mark"><img src="../assets/images/explorer_compass_circle.png" alt="" width="54" height="54"></span><span class="brand-copy"><span class="brand-name">EXPLORERS LEGACY</span><span class="brand-subtitle">STUDIOS</span></span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../games.html">Games</a><a href="../learn.html">Learn</a><a href="../about.html">About</a></nav></header>
 <main id="main-content" tabindex="-1">'''
 
 def footer():
     shop = '''<nav class="footer-support" aria-label="Shop and support"><a href="https://explorerslegacy.etsy.com" target="_blank" rel="noopener noreferrer"><span class="footer-support-label">Etsy Shop</span><span class="footer-support-detail">STEAM printable packs &amp; Explorer Journals</span><span class="visually-hidden"> (opens in a new tab)</span></a><a href="https://buymeacoffee.com/explorerslegacy" target="_blank" rel="noopener noreferrer"><span class="footer-support-label">Buy Me a Coffee</span><span class="footer-support-detail">Support the next adventure</span><span class="visually-hidden"> (opens in a new tab)</span></a></nav>'''
-    return '</main><footer>' + shop + '<p class="footer-legal"><a href="../storm-explorer-privacy.html">Storm Explorer Privacy</a> · <a href="../storm-explorer-disclaimer.html">Disclaimer</a></p>' + '<a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p><p>© 2026 Explorers Legacy Studios LLC</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'
+    social = (ROOT / 'assets/social-footer.html').read_text(encoding='utf-8').strip()
+    legal = '<p class="footer-legal"><a href="../storm-explorer-privacy.html">Storm Explorer Privacy</a> · <a href="../storm-explorer-disclaimer.html">Disclaimer</a></p>'
+    return '</main><footer>' + shop + legal + social + '<a href="../learn.html#expedition-library">Back to Learn expeditions</a><p>Onward to Discovery.</p><p>© 2026 Explorers Legacy Studios LLC</p></footer><script src="../assets/expeditions.js" defer></script></body></html>'
 
 def expedition(item):
     e = {k: ESC(v) if isinstance(v, str) else v for k, v in item.items()}
